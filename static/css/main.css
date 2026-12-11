@@ -643,6 +643,31 @@ a {
 }
 
 /* ---- Pages événement ---- */
+.event-host-logo {
+  width: min(100%, 32rem);
+  margin: 0 auto clamp(1.25rem, 3vw, 2rem);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.event-host-logo img {
+  display: block;
+  width: 100%;
+}
+
+.event-host-logo--sd-worx {
+  position: relative;
+  aspect-ratio: 480 / 180;
+}
+
+.event-host-logo--sd-worx img {
+  /* Affiche la zone du logo dans le visuel original de la soirée. */
+  position: absolute;
+  width: 250%;
+  max-width: none;
+  transform: translate(-40.8%, -55.3%);
+}
+
 .event-page .page-content a:not(.btn) {
   color: var(--blue);
   font-weight: 650;
@@ -707,9 +732,13 @@ a {
   line-height: 1.32;
 }
 
-.talk-card p:last-child {
-  margin-bottom: 0;
+.talk-card .talk-abstract {
   white-space: pre-line;
+}
+
+.talk-card .talk-abstract:last-child,
+.talk-card .talk-slides:last-child {
+  margin-bottom: 0;
 }
 
 .talk-speaker {

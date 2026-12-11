@@ -5,6 +5,11 @@
   </div>
   <div class="container">
     <div class="page-content">
+      {{ with .Params.hostLogo }}
+        <div class="event-host-logo{{ with .crop }} event-host-logo--{{ . }}{{ end }}">
+          <img src="{{ .image | relURL }}" alt="{{ .alt }}" decoding="async">
+        </div>
+      {{ end }}
       <div class="event-introduction">
         {{ .Content }}
       </div>
@@ -17,7 +22,13 @@
               <article class="talk-card">
                 <h3>{{ .title }}</h3>
                 <p class="talk-speaker">{{ i18n "events.by" }} <a href="{{ .speakerUrl }}" target="_blank" rel="noopener noreferrer">{{ .speaker }}</a></p>
-                <p>{{ .abstract }}</p>
+                <p class="talk-abstract">{{ .abstract }}</p>
+                {{ with .slidesPdf }}
+                  <p class="talk-slides"><a class="event-link" href="{{ . | relURL }}" download>{{ i18n "events.downloadSlides" }}</a></p>
+                {{ end }}
+                {{ with .slidesUrl }}
+                  <p class="talk-slides"><a class="event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "events.viewSlidesOnSpeakerDeck" }}</a></p>
+                {{ end }}
               </article>
             {{ end }}
           </div>

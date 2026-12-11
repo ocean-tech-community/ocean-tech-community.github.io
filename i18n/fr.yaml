@@ -72,6 +72,8 @@ events:
   program:
     label: "Au programme"
   talks: Les talks
+  downloadSlides: Télécharger les slides (PDF)
+  viewSlidesOnSpeakerDeck: Voir les slides sur Speaker Deck
   gallery: En images
   galleryOpen: Ouvrir la photo {{ .number }}
   galleryLabel: Photos de l’événement
