@@ -73,14 +73,7 @@ params:
   # L’URL est facultative : le lien d’inscription s’affiche seulement si elle est renseignée.
   nextEvent:
     # Choix possibles : apero ou talk.
-    type: "talk"
-    weekday: "JEU."
-    day: "10"
-    month: "DÉC."
-    time: "18:30"
-    title: "Soirée Ocean Tech chez SD Worx"
-    location: "SD Worx, 52 avenue du 8 Mai 1945, 64100 Bayonne"
-    url: "https://luma.com/94l89teo"
+    title: ""
   cfpUrl: "https://alder-art-bc7.notion.site/bc77aa935f42485697520feff67d2bbd?pvs=105"
   socialMedia:
     linkedin: "https://www.linkedin.com/company/oceantechcommunity"
