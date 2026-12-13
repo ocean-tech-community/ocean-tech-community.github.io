@@ -22,7 +22,9 @@
               <article class="talk-card">
                 <h3>{{ .title }}</h3>
                 <p class="talk-speaker">{{ i18n "events.by" }} <a href="{{ .speakerUrl }}" target="_blank" rel="noopener noreferrer">{{ .speaker }}</a></p>
-                <p class="talk-abstract">{{ .abstract }}</p>
+                {{ range split .abstract "\n\n" }}
+                  <p class="talk-abstract">{{ . }}</p>
+                {{ end }}
                 {{ with .slidesPdf }}
                   <p class="talk-slides"><a class="event-link" href="{{ . | relURL }}" download>{{ i18n "events.downloadSlides" }}</a></p>
                 {{ end }}
