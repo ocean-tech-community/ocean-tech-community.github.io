@@ -26,6 +26,19 @@ talks:
     speakerUrl: "https://fr.linkedin.com/in/lilobase"
     abstract: "À travers les « AI Software Factories », Arnaud revient sur la façon dont l’IA redistribue les rôles dans la fabrication du logiciel. Qui comprend le problème, qui décide et qui vérifie le résultat ? L’objectif reste de transformer un besoin en résultat concret."
     slidesUrl: "https://speakerdeck.com/lilobase/lesscodingmoreengineeringoceantech26"
+gallery:
+  - image: "/images/events/soiree-sd-worx-decembre-2026-01.webp"
+    alt: "Une intervenante prend la parole à côté de l’écran de présentation."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-02.webp"
+    alt: "Vue d’ensemble du public assis face à l’écran chez SD Worx."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-03.webp"
+    alt: "Un intervenant s’adresse aux participant·es réuni·es pour le talk."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-04.webp"
+    alt: "Les participant·es discutent autour du buffet après les talks."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-05.webp"
+    alt: "Un intervenant debout à côté d’une diapositive sur fond sombre."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-06.webp"
+    alt: "Un intervenant présente son sujet devant une diapositive bleue."
 ---
 
 Le 10 décembre 2026, la communauté Ocean Tech s’est retrouvée chez [SD Worx](https://www.sdworx.fr/fr-fr) à Bayonne. Fabien Paupier a parlé de la recherche d’un marché pour un SaaS ou un service. Arnaud Lemaire a ensuite exploré ce que l’IA change dans la façon de développer des logiciels.
