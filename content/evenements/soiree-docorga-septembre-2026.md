@@ -5,8 +5,11 @@ date: 2026-09-22
 event:
   name: "Soirée Ocean Tech chez Docorga"
   description: "Une soirée de talks et de rencontres organisée par Ocean Tech chez Docorga à Bayonne."
-  startDate: "2026-09-22"
+  startDate: "2026-09-22T18:30:00+02:00"
+  endDate: "2026-09-22T23:00:00+02:00"
   locationName: "Docorga"
+  streetAddress: "7 chemin de la Marouette"
+  postalCode: "64100"
   addressLocality: "Bayonne"
   addressCountry: "FR"
   url: "https://luma.com/yr1zyygr"

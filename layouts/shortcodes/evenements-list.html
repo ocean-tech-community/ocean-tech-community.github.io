@@ -1,16 +1,51 @@
+{{ $agenda := partial "agenda.html" .Page }}
+<fieldset id="agenda-filter" hidden>
+  <legend class="sr-only">{{ i18n "events.list.filter" }}</legend>
+  {{ range slice "all" "apero" "talk" "lab" }}
+    <label data-type="{{ . }}">
+      <input class="sr-only" type="radio" name="format" value="{{ . }}" {{ if eq . "all" }}checked{{ end }}>
+      <span>{{ i18n (printf "events.list.%s" .) }}</span>
+    </label>
+  {{ end }}
+</fieldset>
+{{ range slice "upcoming" "past" }}
+<section data-agenda>
+  <h2>{{ i18n (printf "events.list.%s" .) }}</h2>
+  {{ $items := index $agenda . }}
+  <p aria-live="polite" {{ if $items }}hidden{{ end }}>{{ i18n "events.list.empty" }}</p>
 <div class="events-list">
-  {{ range .Page.RegularPages.ByDate.Reverse }}
+  {{ range $items }}
+    <div data-type="{{ .format }}">
     <article class="event-card">
-      <time class="event-date" datetime="{{ .Date.Format "2006-01-02" }}">
-        <span>{{ i18n (printf "events.list.weekdays.%s" (.Date.Format "Monday")) }}</span>
-        <strong>{{ .Date.Format "02" }}</strong>
-        <span>{{ i18n (printf "events.list.months.%s" (.Date.Format "January")) }}</span>
+      <time class="event-date" datetime="{{ .start.Format "2006-01-02" }}">
+        <span>{{ i18n (printf "events.list.weekdays.%s" (.start.Format "Monday")) }}</span>
+        <strong>{{ .start.Format "02" }}</strong>
+        <span>{{ i18n (printf "events.list.months.%s" (.start.Format "January")) }}</span>
       </time>
       <div class="event-content">
-        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        <p>{{ .Description }}</p>
-        <a class="event-link" href="{{ .RelPermalink }}">{{ i18n "events.list.link" }}</a>
+        <h3><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a></h3>
+        <small>{{ .start.Format "02/01/2006" }} · {{ .page.Params.event.locationName }}</small>
+        <p>{{ .page.Description }}</p>
+        <a class="event-link" href="{{ .page.RelPermalink }}">{{ i18n "events.list.link" }}</a>
       </div>
     </article>
+    </div>
   {{ end }}
 </div>
+</section>
+{{ end }}
+<script>
+  const filter = document.querySelector('#agenda-filter');
+  function filterEvents() {
+    const format = filter.querySelector(':checked').value;
+    document.querySelectorAll('[data-agenda]').forEach(section => {
+      section.querySelectorAll('[data-type]').forEach(card => {
+        card.hidden = format !== 'all' && card.dataset.type !== format;
+      });
+      section.querySelector('p').hidden = !!section.querySelector('[data-type]:not([hidden])');
+    });
+  }
+  filter.hidden = false;
+  filter.addEventListener('change', filterEvents);
+  filterEvents();
+</script>

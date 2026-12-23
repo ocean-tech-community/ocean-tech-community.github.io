@@ -5,7 +5,9 @@ date: 2026-06-25
 event:
   name: "Soirée Ocean Tech chez Wikicampers"
   description: "Une soirée de talks et de rencontres organisée par Ocean Tech chez Wikicampers à Bidart."
-  startDate: "2026-06-25"
+  startDate: "2026-06-25T18:30:00+02:00"
+  endDate: "2026-06-25T22:30:00+02:00"
+  postalCode: "64210"
   locationName: "Wikicampers, Technopole Izarbel"
   streetAddress: "29 allée Grace Hopper"
   addressLocality: "Bidart"

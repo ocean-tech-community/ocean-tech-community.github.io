@@ -97,6 +97,7 @@
       "organizer" (dict "@id" (printf "%s#organization" $siteBaseURL))
       "url" .url
     }}
+    {{ with .endDate }}{{ $event = merge $event (dict "endDate" .) }}{{ end }}
     {{ $schemaGraph = $schemaGraph | append $event }}
   {{ end }}
   {{ $schema := dict "@context" "https://schema.org" "@graph" $schemaGraph }}

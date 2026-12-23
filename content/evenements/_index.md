@@ -1,9 +1,11 @@
 ---
-title: "Les événements"
+title: "Les formats"
 description: "Les soirées, apéros et Labs Ocean Tech pour la communauté tech et produit de la côte basco-landaise."
 ---
 
 Ocean Tech réunit la communauté tech & produit de la côte basco-landaise autour de trois formats complémentaires : des apéros pour se rencontrer, des soirées pour découvrir des retours d’expérience et des Labs pour pratiquer ensemble. Que tu sois dev, designer, PM, en freelance, salarié·e, étudiant·e ou simplement curieux·se, tu es le bienvenu aux apéros et aux soirées. Pour les Labs, il faut quelques bases en code.
+
+[Voir les prochains rendez-vous dans l’agenda](/agenda/)
 
 {{< event-types >}}
 
@@ -28,8 +30,6 @@ Tu as une expérience à partager, un projet qui t’a appris quelque chose ou u
 {{< cfp-button >}}
 
 Tu veux en savoir plus avant de proposer ? Consulte la page [Devenir speaker](/devenir-speaker/).
-
-{{< evenements-list >}}
 
 ## Les Labs Ocean Tech
 

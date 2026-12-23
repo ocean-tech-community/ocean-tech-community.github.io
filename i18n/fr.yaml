@@ -17,6 +17,7 @@ navigation:
   partner: Devenir partenaire
   conference: La conférence
   discoverCommunity: Pourquoi Ocean Tech ?
+  agenda: Agenda
   meetings: Les formats
   blog: Le blog
 articles:
@@ -83,7 +84,17 @@ events:
   by: Par
   sponsoredBy: "Pizzas et boissons offertes par"
   list:
-    link: Voir le programme et le retour
+    link: Voir l’événement
+    upcoming: Prochains rendez-vous
+    past: Événements passés
+    empty: Aucune rencontre pour ce format pour le moment.
+    filter: Filtrer par format
+    all: Tous les formats
+    apero: Apéros
+    talk: Soirées
+    lab: Labs
+    register: S’inscrire sur Luma
+    back: Retour à l’agenda
     weekdays:
       Monday: LUN.
       Tuesday: MAR.
