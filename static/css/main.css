@@ -735,7 +735,7 @@ a {
 }
 
 .event-info time { font-weight: 700; }
-.event-info .btn-primary { color: var(--blue-deep); text-decoration: none; }
+.event-info .btn-primary { text-decoration: none; }
 
 .article-page .page-content,
 .event-introduction {
