@@ -67,6 +67,38 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 - Pour un nouvel événement, fournir au minimum titre, description, date et
   métadonnées `event`. Ajouter talks, intervenant·es et galerie seulement quand
   ces informations sont disponibles et validées.
+- Exemple de front matter dans `content/evenements/nom.md` :
+
+  ```yaml
+  ---
+  title: "Titre de la rencontre"
+  description: "Résumé de la rencontre"
+  date: 2026-03-01 # publication de la fiche
+  event:
+    type: talk # apero, talk ou lab
+    name: "Titre de la rencontre"
+    description: "Résumé de la rencontre"
+    startDate: "2026-03-24T18:30:00+01:00"
+    endDate: "2026-03-24T22:30:00+01:00"
+    locationName: "Nom du lieu"
+    streetAddress: "Adresse"
+    postalCode: "Code postal"
+    addressLocality: "Ville"
+    addressCountry: "FR"
+    url: "https://example.org/inscription"
+    # image: "/images/events/photo.jpg"
+    # imageAlt: "Description de la photo"
+  ---
+  ```
+
+  `date` règle la publication Hugo ; `startDate` et `endDate` décrivent la
+  rencontre avec le décalage horaire local. L’URL d’inscription est facultative.
+  Si tu renseignes une photo principale, ajoute son texte alternatif dans
+  `event.imageAlt`. Sinon, le visuel du format dans `hugo.yaml` est utilisé.
+  L’agenda classe les fiches par date de rencontre ; l’accueil affiche le
+  prochain apéro ou talk, jamais un Lab. Les métadonnées sociales et le JSON-LD
+  utilisent le même visuel ; le JSON-LD reprend aussi la canonique, l’adresse,
+  l’inscription et les intervenant·es des `talks` disponibles.
 - Garder les appels à l’action cohérents : rejoindre la communauté, s’inscrire
   au prochain rendez-vous, proposer un sujet ou devenir partenaire.
 
