@@ -3,7 +3,8 @@
   <div class="container nav">
     <div class="brand">
       <a href="{{ "/" | relURL }}" class="logo">
-        <img src="/images/logo.png" alt="Ocean Tech" height="50">
+        {{ $logo := resources.Get "images/logo.png" }}
+        <img src="{{ ($logo.Resize "290x").RelPermalink }}" alt="Ocean Tech" width="145" height="50">
       </a>
     </div>
     <nav class="nav-links" aria-label="{{ i18n "navigation.main" }}">

@@ -63,7 +63,7 @@
             <div class="event-thumbnails">
             {{ range $index, $photo := . }}
               <button class="event-thumbnail" type="button" data-gallery-open="{{ $index }}" aria-label="{{ i18n "events.galleryOpen" (dict "number" (add $index 1)) }}">
-                <img src="{{ $photo.image }}" alt="{{ $photo.alt }}" loading="lazy" decoding="async">
+                {{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" "thumbnail") }}
               </button>
             {{ end }}
             </div>
@@ -72,7 +72,7 @@
               <div class="event-lightbox-viewport">
               {{ range $index, $photo := . }}
                 <figure class="event-carousel-slide" {{ if ne $index 0 }}hidden{{ end }}>
-                  <img src="{{ $photo.image }}" alt="{{ $photo.alt }}" decoding="async">
+                  <template>{{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" "slide" "eager" true) }}</template>
                 </figure>
               {{ end }}
               </div>
@@ -98,6 +98,8 @@
     const show = (nextIndex) => {
       index = (nextIndex + slides.length) % slides.length;
       slides.forEach((slide, slideIndex) => { slide.hidden = slideIndex !== index; });
+      const template = slides[index].querySelector('template');
+      if (template) template.replaceWith(template.content);
       current.textContent = index + 1;
     };
     gallery.querySelectorAll('[data-gallery-open]').forEach((thumbnail) => {

@@ -58,6 +58,30 @@ menus:
       params:
         class: "btn btn-primary"
 params:
+  photos:
+    quality: 77
+    profiles:
+      card:
+        widths: [480, 800]
+        sizes: "(max-width: 768px) 92vw, 360px"
+      secondary:
+        widths: [240, 480]
+        sizes: "200px"
+      thumbnail:
+        widths: [480, 800]
+        sizes: "(max-width: 560px) 92vw, 372px"
+      portrait:
+        widths: [80, 160]
+        sizes: "72px"
+      cover:
+        widths: [480, 800, 1200]
+        sizes: "min(92vw, 760px)"
+      conference:
+        widths: [480, 800, 1200]
+        sizes: "(max-width: 768px) 92vw, 800px"
+      slide:
+        widths: [480, 800, 1200, 1920]
+        sizes: "min(100vw - 2rem, 1000px)"
   conferenceFeedbackUrl: "https://docs.google.com/forms/d/e/1FAIpQLScJnuJe15aXWPgtZa4rDXo42fiio81MoftK3WsTgKnq1BpzTQ/viewform?usp=dialog"
   description: "Ocean Tech rassemble la communauté tech & produit de la côte basco-landaise. Apéros, talks et Labs pour partager, apprendre et créer du lien entre passionné·es de la tech et du produit, au Pays Basque et dans les Landes."
   socialImage: "/images/social-card.png"
@@ -92,3 +116,11 @@ params:
     linkedin: "https://www.linkedin.com/company/oceantechcommunity"
     instagram: "https://www.instagram.com/oceantechcommunity/"
     bluesky: "https://bsky.app/profile/oceantechcommunity.bsky.social"
+
+# Publier aussi les originaux aux URL historiques (partages, liens directs).
+module:
+  mounts:
+    - source: static
+      target: static
+    - source: assets/images
+      target: static/images

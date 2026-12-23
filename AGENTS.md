@@ -31,7 +31,7 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 ## Conventions du projet
 
 - Le site est un site statique Hugo. Les sources sont dans `content/`,
-  `layouts/`, `static/`, `i18n/fr.yaml` et `hugo.yaml`.
+  `layouts/`, `assets/`, `static/`, `i18n/fr.yaml` et `hugo.yaml`.
 - Ne jamais modifier `public/` manuellement : c’est le résultat de la build.
 - Mettre les textes réutilisés de l’interface dans `i18n/fr.yaml` plutôt que de
   les dupliquer dans les layouts.
@@ -48,7 +48,22 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 
 - Les pages éditoriales se trouvent dans `content/*.md`.
 - Les événements sont dans `content/evenements/*.md` ; leurs photos vont dans
-  `static/images/events/` avec un texte alternatif descriptif.
+  `assets/images/events/`. Déposer uniquement l’original (JPEG, PNG ou WebP).
+  Dans le front matter Markdown, conserver le chemin public et décrire la photo.
+
+  ```yaml
+  gallery:
+    - image: "/images/events/nom-de-la-photo.jpg"
+      alt: "Une intervenante répond aux questions du public"
+  ```
+
+- Pour les articles, utiliser `image` et `imageAlt`. Pour les autres photos
+  locales, le chemin `/images/…` correspond à `assets/images/…`. Les originaux
+  restent publics grâce au montage dans `hugo.yaml`. Ne pas les dupliquer dans
+  `static/`. Garder les icônes et les cartes sociales statiques.
+- Réutiliser `layouts/partials/photo.html` dans les modèles. Les profils de
+  largeur et la qualité WebP sont dans `params.photos` de `hugo.yaml`.
+  Hugo génère les variantes à la compilation. Ne pas les versionner.
 - Pour un nouvel événement, fournir au minimum titre, description, date et
   métadonnées `event`. Ajouter talks, intervenant·es et galerie seulement quand
   ces informations sont disponibles et validées.

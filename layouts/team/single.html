@@ -11,7 +11,7 @@
           {{ $member := . }}
           <article class="team-member">
             {{ with .image }}
-              <img class="team-member-photo" src="{{ . }}" alt="Portrait de {{ $member.name }}" loading="lazy">
+              {{ partial "photo.html" (dict "src" . "alt" (printf "Portrait de %s" $member.name) "profile" "portrait" "class" "team-member-photo") }}
             {{ else }}
               <div class="team-member-photo" aria-hidden="true">{{ .initials }}</div>
             {{ end }}
