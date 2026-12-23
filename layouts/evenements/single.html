@@ -20,7 +20,7 @@
             </div>
           </div>
           {{ if not (partial "event-ended.html" .) }}
-            {{ with .url }}<a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "events.list.register" }}</a>{{ end }}
+            {{ with .url }}<a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener noreferrer" {{ partial "analytics-attrs.html" (dict "event" "event-register-click" "data" (merge (partial "event-analytics.html" $) (dict "source" "event"))) }}>{{ i18n "events.list.register" }}</a>{{ end }}
           {{ end }}
         </div>
       {{ end }}
@@ -37,7 +37,7 @@
         <section class="event-talks" aria-labelledby="talks-title">
           <h2 id="talks-title">{{ i18n "events.talks" }}</h2>
           <div class="talks-grid">
-            {{ range . }}
+            {{ range $index, $talk := . }}
               <article class="talk-card">
                 <h3>{{ .title }}</h3>
                 <p class="talk-speaker">{{ i18n "events.by" }} {{ if .speakerUrl }}<a href="{{ .speakerUrl }}" target="_blank" rel="noopener noreferrer">{{ .speaker }}</a>{{ else }}{{ .speaker }}{{ end }}</p>
@@ -45,10 +45,10 @@
                   <p class="talk-abstract">{{ . }}</p>
                 {{ end }}
                 {{ with .slidesPdf }}
-                  <p class="talk-slides"><a class="event-link" href="{{ . | relURL }}" download>{{ i18n "events.downloadSlides" }}</a></p>
+                  <p class="talk-slides"><a class="event-link" href="{{ . | relURL }}" download {{ partial "analytics-attrs.html" (dict "event" "event-slides-click" "data" (dict "slug" $.File.BaseFileName "talk" (printf "talk-%d" (add $index 1)) "resource" "pdf")) }}>{{ i18n "events.downloadSlides" }}</a></p>
                 {{ end }}
                 {{ with .slidesUrl }}
-                  <p class="talk-slides"><a class="event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "events.viewSlidesOnSpeakerDeck" }}</a></p>
+                  <p class="talk-slides"><a class="event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer" {{ partial "analytics-attrs.html" (dict "event" "event-slides-click" "data" (dict "slug" $.File.BaseFileName "talk" (printf "talk-%d" (add $index 1)) "resource" "external")) }}>{{ i18n "events.viewSlidesOnSpeakerDeck" }}</a></p>
                 {{ end }}
               </article>
             {{ end }}

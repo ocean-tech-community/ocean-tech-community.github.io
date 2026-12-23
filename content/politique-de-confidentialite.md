@@ -27,7 +27,9 @@ Pour vous désinscrire, utilisez le lien présent dans chaque e-mail. Pour toute
 
 ## Mesure d’audience
 
-Nous utilisons Umami pour mesurer l’audience du site et mieux comprendre les pages consultées. Cette mesure est configurée sans cookie publicitaire et n’a pas pour objet de vous suivre à des fins commerciales.
+Nous utilisons Umami pour mesurer l’audience du site, les pages consultées et certains usages : clics vers les inscriptions aux rendez-vous, la communauté, les formulaires de proposition et de conférence, le contact partenaire et les ressources des talks, ainsi que les changements de filtre de l’agenda. Les mesures de clic ne confirment pas une inscription ou un envoi de formulaire.
+
+Les propriétés ajoutées à ces événements décrivent le rendez-vous, la ressource ou le filtre utilisé. Elles ne contiennent ni adresse e-mail, ni saisie de formulaire, ni URL complète. Cette mesure est configurée sans cookie publicitaire et n’a pas pour objet de vous suivre à des fins commerciales.
 
 ## Mise à jour de cette politique
 

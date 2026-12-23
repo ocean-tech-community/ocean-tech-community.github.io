@@ -1,0 +1,4 @@
+{{ $event := .Params.event }}
+{{ $data := dict "slug" .File.BaseFileName "format" ($event.type | default "talk") }}
+{{ with $event.addressLocality }}{{ $data = merge $data (dict "city" .) }}{{ end }}
+{{ return $data }}

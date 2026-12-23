@@ -23,6 +23,7 @@
 </section>
 
 {{ range first 1 $featured }}
+{{ $eventPage := .page }}
 {{ $nextEvent := .page.Params.event }}
 {{ $start := .start }}
 {{ $eventImage := partial "event-image.html" .page }}
@@ -39,7 +40,7 @@
           <p class="next-event-location">{{ $nextEvent.locationName }}{{ with $nextEvent.streetAddress }}, {{ . }}{{ end }}, {{ with $nextEvent.postalCode }}{{ . }} {{ end }}{{ $nextEvent.addressLocality }}</p>
           <p class="next-event-free">{{ i18n "home.homepage.nextEvent.free" }}</p>
         </div>
-        {{ with $nextEvent.url }}<a class="next-event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "home.homepage.nextEvent.link" }}</a>{{ end }}
+        {{ with $nextEvent.url }}<a class="next-event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer" {{ partial "analytics-attrs.html" (dict "event" "event-register-click" "data" (merge (partial "event-analytics.html" $eventPage) (dict "source" "home"))) }}>{{ i18n "home.homepage.nextEvent.link" }}</a>{{ end }}
       </div>
       <div class="next-event-aside">
         {{ partial "photo.html" (dict "src" $eventImage.image "alt" $eventImage.imageAlt "profile" "card" "class" "next-event-image") }}
