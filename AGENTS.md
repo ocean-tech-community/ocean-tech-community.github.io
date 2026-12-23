@@ -30,8 +30,12 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 
 ## Conventions du projet
 
+- Avant de travailler sur les dernières évolutions, vérifier la branche et les
+  changements locaux avec `git status -sb`. Comparer avec `origin/main` si
+  nécessaire avant de conclure qu’un fichier ou une fonctionnalité manque.
 - Le site est un site statique Hugo. Les sources sont dans `content/`,
-  `layouts/`, `assets/`, `static/`, `i18n/fr.yaml` et `hugo.yaml`.
+  `layouts/`, `assets/`, `static/`, `data/`, `i18n/fr.yaml` et `hugo.yaml`.
+  Les menus sont dans `hugo.yaml` et les styles dans `static/css/main.css`.
 - Ne jamais modifier `public/` manuellement : c’est le résultat de la build.
 - Mettre les textes réutilisés de l’interface dans `i18n/fr.yaml` plutôt que de
   les dupliquer dans les layouts.
@@ -39,8 +43,11 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
   liens dupliqués.
 - Conserver la navigation, le rendu mobile, les libellés ARIA et les attributs
   de sécurité des liens externes (`noopener noreferrer`).
-- Préserver les métadonnées SEO et les données structurées dans
-  `layouts/_default/baseof.html`.
+- `layouts/_default/baseof.html` centralise les titres SEO, les cartes sociales
+  et le JSON-LD (dont Event, BlogPosting et BreadcrumbList). Garder le titre
+  visible dans `title` et réserver `seoTitle` aux titres de recherche spécifiques.
+- Pour les liens internes des modèles, utiliser `relref`. Réutiliser
+  `layouts/partials/back-link.html` pour les retours vers les listes.
 - Ne pas ajouter une dépendance JavaScript ou un service externe pour résoudre
   une interaction simple.
 
@@ -48,7 +55,14 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 
 - Pour rédiger ou modifier une fiche événement ou un article, lire le skill
   [Ocean Tech Content](skills/ocean-tech-content/SKILL.md) et sa référence dédiée.
-- Les pages éditoriales se trouvent dans `content/*.md`.
+- Les pages éditoriales se trouvent dans `content/*.md` et le blog dans
+  `content/articles/`. Distinguer les pages de liste `_index.md` des fiches.
+- `content/agenda.md` liste les rencontres via le shortcode `evenements-list`.
+  `content/evenements/_index.md` présente les formats. Les suggestions de
+  soirées et Labs passés viennent de `layouts/partials/past-events.html`.
+- Pour annoncer une rencontre, modifier sa fiche. L’accueil sélectionne le
+  premier apéro ou la première soirée à venir depuis `layouts/partials/agenda.html`.
+  Ne pas réintroduire `params.nextEvent`. La CI régénère le site chaque nuit.
 - Les événements sont dans `content/evenements/*.md` ; leurs photos vont dans
   `assets/images/events/`. Déposer uniquement l’original (JPEG, PNG ou WebP).
   Dans le front matter Markdown, conserver le chemin public et décrire la photo.
@@ -63,9 +77,9 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
   locales, le chemin `/images/…` correspond à `assets/images/…`. Les originaux
   restent publics grâce au montage dans `hugo.yaml`. Ne pas les dupliquer dans
   `static/`. Garder les icônes et les cartes sociales statiques.
-- Pour les articles, suivre la référence `skills/ocean-tech-content/references/articles.md`.
-  Ajouter `lastmod` uniquement lors d’une vraie mise à jour éditoriale, avec une
-  date postérieure à la publication. BlogPosting utilise ce champ s’il est renseigné.
+- Pour les galeries des événements et de la communauté, conserver PhotoSwipe
+  fourni dans `static/vendor/` et le partial `gallery.html`. Préserver
+  `data-gallery`, les boutons `data-photo` et l’option `gallery` de `photo.html`.
 - Réutiliser `layouts/partials/photo.html` dans les modèles. Les profils de
   largeur et la qualité WebP sont dans `params.photos` de `hugo.yaml`.
   Hugo génère les variantes à la compilation. Ne pas les versionner.
@@ -75,7 +89,10 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 - Garder les appels à l’action cohérents : rejoindre la communauté, s’inscrire
   au prochain rendez-vous, proposer un sujet ou devenir partenaire.
 
-## Qualité et livraison
+## Mesure d’audience
+
+- Réutiliser `layouts/partials/analytics-attrs.html` pour les attributs de clic
+  et `event-analytics.html` pour les données d’inscription.
 
 - Umami est chargé uniquement en production. Pour les clics, utiliser les
   attributs natifs `data-umami-event` et `data-umami-event-*` ; le filtre de
@@ -91,13 +108,19 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
   réseaux sociaux ou confirmations d’inscription. Simuler Umami localement
   pour vérifier les événements sans envoyer de données de test en production.
 
+## Qualité et livraison
+
 - Préserver les changements existants qui ne concernent pas la demande.
 - Utiliser `apply_patch` pour les modifications de fichiers.
 - Pour lancer le site localement avec rechargement automatique, exécuter
   `hugo server --buildDrafts`, puis ouvrir l’URL affichée par Hugo
   (habituellement `http://localhost:1313/`).
-- Après une modification, lancer une vérification proportionnée au changement ;
-  pour le site, préférer une build Hugo lorsqu’elle est disponible.
+- Vérifier le diff avec `git diff --check`. Pour le site, comparer `hugo version`
+  à `HUGO_VERSION` dans `.github/workflows/hugo.yaml`, puis lancer
+  `hugo --minify --environment production` et contrôler les pages concernées.
+- Si l’interface change, tester sur mobile et ordinateur, y compris au clavier.
+  Pour une galerie, vérifier les proportions, l’ouverture, la navigation et
+  la fermeture avec Échap.
 - Signaler clairement les limites, hypothèses ou éléments restant à valider.
 - Ne pas committer, pousser, déployer ou modifier une configuration externe sans
   demande explicite.

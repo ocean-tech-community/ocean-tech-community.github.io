@@ -1,6 +1,7 @@
 # Articles du blog
 
-Créer `content/articles/nom.md` en suivant les articles existants.
+Pour un nouvel article, créer `content/articles/nom.md` sur le modèle du
+[bilan de la première année](../../../content/articles/un-an-ocean-tech.md).
 
 ~~~yaml
 ---
@@ -20,3 +21,10 @@ Le visuel sert à la couverture, aux cartes et aux métadonnées sociales.
 Hugo génère le JSON-LD `BlogPosting` depuis les champs disponibles.
 Ajouter `lastmod: 2026-03-05` uniquement si l’article a réellement été mis à
 jour à cette date, après sa publication. Cette date alimente `dateModified`.
+
+## Contrôles après compilation
+
+Vérifier la carte dans `/articles/`, la couverture et le lien de retour sur
+l’article. Contrôler la description, l’image sociale et les données structurées
+BlogPosting et BreadcrumbList. Si `socialImage` diffère de `image`, la première
+sert au partage et la seconde reste celle du BlogPosting.
