@@ -1,6 +1,7 @@
 ---
 title: "Questions fréquentes"
-description: "Toutes les informations pratiques pour participer aux apéros, soirées et Labs Ocean Tech."
+seoTitle: "FAQ – Participer aux rencontres Ocean Tech"
+description: "Comment s’inscrire ? Peut-on venir seul·e ou quand on débute ? Trouve les réponses à tes questions avant ton premier apéro, ta première soirée ou ton premier Lab."
 ---
 
 ## Participer à Ocean Tech

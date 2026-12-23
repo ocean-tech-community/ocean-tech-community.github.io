@@ -1,7 +1,17 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  {{ $title := cond .IsHome .Site.Title (printf "%s | Ocean Tech" .Title) }}
+  {{ $title := cond .IsHome .Site.Title .Title }}
+  {{ with .Params.seoTitle }}
+    {{ $title = . }}
+  {{ else with .Params.event }}
+    {{ if and (eq .type "apero") .addressLocality .startDate }}
+      {{ $title = i18n "seo.apero" (dict "City" .addressLocality "Date" (time.Format "2 January 2006" .startDate)) }}
+    {{ end }}
+  {{ end }}
+  {{ if not (in (lower $title) "ocean tech") }}
+    {{ $title = printf "%s | Ocean Tech" $title }}
+  {{ end }}
   {{ $description := .Description | default .Site.Params.description }}
   {{ $socialImage := .Params.socialImage | default .Site.Params.socialImage }}
   {{ $socialImageAlt := .Params.socialImageAlt | default .Site.Params.socialImageAlt }}

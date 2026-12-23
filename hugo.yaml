@@ -1,6 +1,6 @@
 defaultContentLanguage: fr
 baseURL: "https://www.oceantech.community/"
-title: "Ocean Tech, la communauté tech & produit sur la côte basco-landaise"
+title: "Ocean Tech – Communauté tech et produit du Pays basque et des Landes"
 # Le site n'utilise pas de taxonomies : ne pas publier ni indexer les pages
 # génériques /categories/ et /tags/.
 taxonomies: {}
@@ -83,7 +83,7 @@ params:
         widths: [480, 800, 1200, 1920]
         sizes: "min(100vw - 2rem, 1000px)"
   conferenceFeedbackUrl: "https://docs.google.com/forms/d/e/1FAIpQLScJnuJe15aXWPgtZa4rDXo42fiio81MoftK3WsTgKnq1BpzTQ/viewform?usp=dialog"
-  description: "Ocean Tech rassemble la communauté tech & produit de la côte basco-landaise. Apéros, talks et Labs pour partager, apprendre et créer du lien entre passionné·es de la tech et du produit, au Pays Basque et dans les Landes."
+  description: "Rencontre la communauté tech et produit du Pays basque et des Landes autour d’un verre, lors d’une soirée de talks ou en pratiquant entre pairs dans un Lab."
   socialImage: "/images/social-card.png"
   socialImageAlt: "Ocean Tech, la communauté tech et produit basco-landaise"
   meetupUrl: "https://luma.com/3ojwbkib"

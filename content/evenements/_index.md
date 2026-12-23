@@ -1,6 +1,7 @@
 ---
 title: "Les formats"
-description: "Les soirées, apéros et Labs Ocean Tech pour la communauté tech et produit de la côte basco-landaise."
+seoTitle: "Apéros, soirées et Labs tech et produit"
+description: "Quel format choisir ? Viens faire connaissance à l’apéro, écouter des talks en soirée ou pratiquer entre pairs en petit comité lors d’un Lab."
 ---
 
 Ocean Tech réunit la communauté tech & produit de la côte basco-landaise autour de trois formats complémentaires : des apéros pour se rencontrer, des soirées pour découvrir des retours d’expérience et des Labs pour pratiquer ensemble. Que tu sois dev, designer, PM, en freelance, salarié·e, étudiant·e ou simplement curieux·se, tu es le bienvenu aux apéros et aux soirées. Pour les Labs, il faut quelques bases en code.

@@ -1,6 +1,7 @@
 ---
 title: "L’équipe"
-description: "Découvrez les personnes qui font vivre Ocean Tech."
+seoTitle: "L’équipe qui organise les rencontres Ocean Tech"
+description: "Découvre les personnes qui font vivre la communauté tech et produit sur la côte basco-landaise et organisent les rencontres Ocean Tech."
 type: "team"
 members:
   - name: "Arnaud Langlade"

@@ -1,5 +1,6 @@
 ---
 title: "Soirée Ocean Tech chez Docorga"
+seoTitle: "Produit et open source chez Docorga – 24 mars 2026"
 description: "Retour sur la soirée Ocean Tech chez Docorga à Bayonne : produit en environnement projet et contribution open source."
 date: 2026-03-24
 event:

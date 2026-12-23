@@ -1,5 +1,6 @@
 ---
 title: "Et si on créait une conférence Tech & Produit au Pays basque ?"
+seoTitle: "Projet de conférence tech et produit au Pays basque"
 description: "Une conférence Tech & Produit au Pays basque est à l’étude. Partage tes attentes et les sujets qui te donneraient envie de venir avec Ocean Tech."
 type: conference
 ---
