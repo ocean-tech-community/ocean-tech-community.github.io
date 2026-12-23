@@ -1,6 +1,11 @@
 {{ define "main" }}
 {{ $agenda := partial "agenda.html" . }}
-{{ $featured := where $agenda.upcoming "format" "in" (slice "apero" "talk") }}
+{{ $featured := slice }}
+{{ range $agenda.upcoming }}
+  {{ if in (slice "apero" "talk") .page.Params.event.type }}
+    {{ $featured = $featured | append . }}
+  {{ end }}
+{{ end }}
 
 <section class="home-hero">
   <div class="container home-hero-content">
@@ -89,8 +94,7 @@
         </div>
       </article>
       <article class="format-card">
-        {{ $labImage := site.Params.eventTypeImages.lab }}
-        {{ partial "photo.html" (dict "src" $labImage.image "alt" $labImage.imageAlt "profile" "card") }}
+        {{ partial "photo.html" (dict "src" "/images/events/docorga-communaute.webp" "alt" (i18n "home.homepage.formats.labs.imageAlt") "profile" "card") }}
         <div class="format-card-content">
           <p class="format-frequency">{{ i18n "home.homepage.formats.labs.frequency" }}</p>
           <h3>{{ i18n "home.homepage.formats.labs.title" }}</h3>

@@ -18,8 +18,16 @@
   {{ $organizationImage := $socialImage }}
   {{ if .Params.event }}
     {{ $image := partial "event-image.html" . }}
-    {{ $socialImage = $image.image }}
-    {{ $socialImageAlt = $image.imageAlt }}
+    {{ $socialImage = $image.image | default "" }}
+    {{ $socialImageAlt = $image.imageAlt | default "" }}
+  {{ else if and .IsPage (eq .Section "articles") }}
+    {{ if .Params.socialImage }}
+      {{ $socialImage = .Params.socialImage }}
+      {{ $socialImageAlt = .Params.socialImageAlt | default "" }}
+    {{ else if .Params.image }}
+      {{ $socialImage = .Params.image }}
+      {{ $socialImageAlt = .Params.imageAlt | default "" }}
+    {{ end }}
   {{ end }}
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
@@ -116,8 +124,8 @@
       )
       "organizer" (dict "@id" (printf "%s#organization" $siteBaseURL))
       "url" $page.Permalink
-      "image" ($image.image | absURL)
     }}
+    {{ with $image.image }}{{ $event = merge $event (dict "image" (. | absURL)) }}{{ end }}
     {{ with .endDate }}{{ $event = merge $event (dict "endDate" .) }}{{ end }}
     {{ with .url }}{{ $event = merge $event (dict "offers" (dict "@type" "Offer" "url" .)) }}{{ end }}
     {{ $performers := slice }}
@@ -132,6 +140,19 @@
     {{ end }}
     {{ if $performers }}{{ $event = merge $event (dict "performer" $performers) }}{{ end }}
     {{ $schemaGraph = $schemaGraph | append $event }}
+  {{ end }}
+  {{ if and .IsPage (eq .Section "articles") }}
+    {{ $article := dict
+      "@type" "BlogPosting"
+      "@id" (printf "%s#article" .Permalink)
+      "mainEntityOfPage" (dict "@id" (printf "%s#webpage" .Permalink))
+      "headline" .Title
+      "description" $description
+      "datePublished" (.Date.Format "2006-01-02")
+    }}
+    {{ with .Params.image }}{{ $article = merge $article (dict "image" (. | absURL)) }}{{ end }}
+    {{ with .Params.author }}{{ $article = merge $article (dict "author" (dict "@type" "Person" "name" .)) }}{{ end }}
+    {{ $schemaGraph = $schemaGraph | append $article }}
   {{ end }}
   {{ $schema := dict "@context" "https://schema.org" "@graph" $schemaGraph }}
   <script type="application/ld+json">

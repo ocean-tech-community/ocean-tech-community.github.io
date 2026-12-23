@@ -94,9 +94,6 @@ params:
     talk:
       image: "/images/events/wikicampers-ux-writing.webp"
       imageAlt: "Une intervenante présente un talk lors d’une soirée Ocean Tech chez Wikicampers"
-    lab:
-      image: "/images/hero.webp"
-      imageAlt: "Illustration d’un ordinateur portable affichant une vague"
   cfpUrl: "https://alder-art-bc7.notion.site/bc77aa935f42485697520feff67d2bbd?pvs=105"
   socialMedia:
     linkedin: "https://www.linkedin.com/company/oceantechcommunity"
@@ -106,11 +103,7 @@ params:
 # Publier aussi les originaux aux URL historiques (partages, liens directs).
 module:
   mounts:
-    - source: assets
-      target: assets
     - source: static
       target: static
     - source: assets/images
       target: static/images
-    - source: static/images/hero.webp
-      target: assets/images/hero.webp
