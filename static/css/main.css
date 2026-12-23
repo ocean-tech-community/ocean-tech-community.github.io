@@ -551,7 +551,6 @@ a {
 .article-meta { color: #52616b; font-size: 0.9rem; }
 .article-byline { text-align: center; margin: -0.8rem 0 2rem; }
 .article-back, .article-cover { max-width: 760px; margin: 0 auto 2rem; }
-.article-back { font-size: 0.9rem; }
 .article-page .page-content + .article-back { margin-top: 2rem; }
 .article-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; }
 @media (max-width: 640px) {
@@ -689,22 +688,32 @@ a {
 
 .event-back {
   margin-bottom: 0.75rem;
+}
+
+.page-back {
   color: var(--muted);
   font-size: 0.9rem;
 }
 
-.event-back a {
-  display: inline-block;
+.page-back a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
   padding: 0.25rem 0;
 }
 
-.event-back a:hover,
-.event-back a:focus-visible {
+.page-back a:hover,
+.page-back a:focus-visible {
   color: var(--blue);
+}
+
+.page-back a:hover span,
+.page-back a:focus-visible span {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
+.page-back a:focus-visible,
 .event-page a:focus-visible {
   outline: 3px solid var(--teal);
   outline-offset: 3px;
