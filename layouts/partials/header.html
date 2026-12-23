@@ -14,12 +14,12 @@
             <summary class="nav-link">{{ i18n .Identifier }} <svg class="nav-help-chevron" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="m1 1 5 5 5-5"/></svg></summary>
             <div class="nav-help-panel">
               {{ range .Children }}
-                <a href="{{ .URL }}">{{ i18n .Identifier }}</a>
+                <a href="{{ .URL }}"{{ if eq .Identifier "buttons.join" }} data-umami-event="community-join-click"{{ end }}>{{ i18n .Identifier }}</a>
               {{ end }}
             </div>
           </details>
         {{ else }}
-          <a class="{{ .Params.class | default "nav-link" }}" href="{{ .URL }}">{{ i18n .Identifier }}</a>
+          <a class="{{ .Params.class | default "nav-link" }}" href="{{ .URL }}"{{ if eq .Identifier "buttons.join" }} data-umami-event="community-join-click"{{ end }}>{{ i18n .Identifier }}</a>
         {{ end }}
       {{ end }}
     </nav>
@@ -33,11 +33,11 @@
             <details class="mobile-help-menu" name="mobile-navigation">
               <summary>{{ i18n .Identifier }} <svg class="nav-help-chevron" viewBox="0 0 12 8" aria-hidden="true" focusable="false"><path d="m1 1 5 5 5-5"/></svg></summary>
               {{ range .Children }}
-                <a class="mobile-nav-link" href="{{ .URL }}">{{ i18n .Identifier }}</a>
+                <a class="mobile-nav-link" href="{{ .URL }}"{{ if eq .Identifier "buttons.join" }} data-umami-event="community-join-click"{{ end }}>{{ i18n .Identifier }}</a>
               {{ end }}
             </details>
           {{ else }}
-            <a class="{{ .Params.class | default "mobile-nav-link" }}" href="{{ .URL }}">{{ i18n .Identifier }}</a>
+            <a class="{{ .Params.class | default "mobile-nav-link" }}" href="{{ .URL }}"{{ if eq .Identifier "buttons.join" }} data-umami-event="community-join-click"{{ end }}>{{ i18n .Identifier }}</a>
           {{ end }}
         {{ end }}
       </nav>

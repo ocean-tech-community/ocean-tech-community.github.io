@@ -77,6 +77,20 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 
 ## Qualité et livraison
 
+- Umami est chargé uniquement en production. Pour les clics, utiliser les
+  attributs natifs `data-umami-event` et `data-umami-event-*` ; le filtre de
+  l’agenda utilise `window.umami?.track?.` après un changement effectif.
+- Événements : `event-register-click` (slug, format, city si disponible,
+  source : home ou event), `community-join-click`, `speaker-apply-click`,
+  `partner-contact-click`, `conference-feedback-click`, `event-slides-click`
+  (slug, talk : position `talk-N`, resource : pdf ou external), `agenda-filter`
+  (format : all, apero, talk ou lab). Le slug vient du nom du fichier Hugo.
+- Mesurer les clics, sans déduire une conversion. Limiter les propriétés aux
+  métadonnées publiques et aux emplacements : aucun nom de personne, e-mail,
+  contenu de formulaire ou URL complète. Ne pas instrumenter les galeries,
+  réseaux sociaux ou confirmations d’inscription. Simuler Umami localement
+  pour vérifier les événements sans envoyer de données de test en production.
+
 - Préserver les changements existants qui ne concernent pas la demande.
 - Utiliser `apply_patch` pour les modifications de fichiers.
 - Pour lancer le site localement avec rechargement automatique, exécuter

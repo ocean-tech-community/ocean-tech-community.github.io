@@ -1,0 +1,6 @@
+{{/* Les clés et valeurs sont définies par les modèles, jamais par les visiteurs. */}}
+{{ $attrs := printf `data-umami-event="%s"` (htmlEscape .event) }}
+{{ range $key, $value := .data }}
+  {{ $attrs = printf `%s data-umami-event-%s="%s"` $attrs $key (htmlEscape (printf "%v" $value)) }}
+{{ end }}
+{{ return ($attrs | safeHTMLAttr) }}
