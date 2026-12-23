@@ -1,6 +1,7 @@
 ---
 title: "Devenir speaker"
-description: "Propose un talk, un retour d’expérience ou une discussion pour une prochaine soirée Ocean Tech."
+seoTitle: "Proposer un talk tech ou produit sur la côte basco-landaise"
+description: "Tu as une expérience à partager, même pour une première prise de parole ? Propose un sujet pour une soirée Ocean Tech au Pays basque ou dans les Landes."
 ---
 
 Tu as un sujet, une expérience ou une idée à partager ? Viens en parler avec la communauté Ocean Tech. Pas besoin d’avoir tout résolu : les retours concrets, les apprentissages et les questions qui font réfléchir nous intéressent.

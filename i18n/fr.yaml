@@ -1,3 +1,5 @@
+seo:
+  apero: "Apéro Ocean Tech à {{ .City }} – {{ .Date }}"
 buttons:
   join: Rejoins-nous
   meetup: Inscris-toi au prochain rendez-vous

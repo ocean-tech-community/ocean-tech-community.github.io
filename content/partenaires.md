@@ -1,6 +1,7 @@
 ---
 title: "Devenir partenaire"
-description: "Accueillez ou soutenez les soirées et Labs Ocean Tech sur la côte basco-landaise."
+seoTitle: "Devenir partenaire des rencontres Ocean Tech"
+description: "Ton entreprise est au Pays basque ou dans les Landes ? Accueille une soirée ou un Lab, ou soutiens les échanges après les talks en offrant pizzas et boissons."
 ---
 
 On cherche toujours des entreprises locales qui ont envie d’aider Ocean Tech à faire vivre la communauté tech & produit sur la côte basco-landaise. Tu as un lieu, tu veux soutenir une soirée, un Lab ou simplement donner un coup de main ? Parlons-en.

@@ -1,5 +1,6 @@
 ---
 title: "Soirée Ocean Tech chez Docorga"
+seoTitle: "Shaka, IA et données chez Docorga – 22 septembre 2026"
 description: "Retour sur la soirée Ocean Tech chez Docorga à Bayonne : Shaka, partage des données avec l’IA et échanges entre pairs."
 date: 2026-09-22
 event:
