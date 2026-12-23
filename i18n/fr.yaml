@@ -78,9 +78,6 @@ events:
   gallery: En images
   galleryOpen: Ouvrir la photo {{ .number }}
   galleryLabel: Photos de l’événement
-  galleryClose: Fermer le diaporama
-  galleryPrevious: Photo précédente
-  galleryNext: Photo suivante
   by: Par
   sponsoredBy: "Pizzas et boissons offertes par"
   list:
@@ -279,6 +276,10 @@ community:
     text: Inscris-toi pour recevoir les prochaines dates Ocean Tech.
   lightbox:
     label: Agrandissement d’image
-    close: Fermer l’image
-    previous: Photo précédente
-    next: Photo suivante
+
+gallery:
+  close: Fermer le diaporama
+  previous: Photo précédente
+  next: Photo suivante
+  zoom: Zoom avant ou arrière
+  error: Impossible de charger la photo.
