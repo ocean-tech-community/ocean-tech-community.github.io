@@ -1,14 +1,6 @@
 {{ define "main" }}
-{{ $nextEvent := site.Params.nextEvent }}
-{{ $hasNextEvent := and $nextEvent $nextEvent.weekday $nextEvent.day $nextEvent.month $nextEvent.title }}
-{{ $eventImage := site.Params.eventPlaceholderImage }}
-{{ $eventImageAlt := site.Params.eventPlaceholderImageAlt | default $nextEvent.title }}
-{{ with index site.Params.eventTypeImages ($nextEvent.type | default "apero") }}
-  {{ $eventImage = .image | default $eventImage }}
-  {{ $eventImageAlt = .imageAlt | default $eventImageAlt }}
-{{ end }}
-{{ with $nextEvent.image }}{{ $eventImage = . }}{{ end }}
-{{ with $nextEvent.imageAlt }}{{ $eventImageAlt = . }}{{ end }}
+{{ $agenda := partial "agenda.html" . }}
+{{ $featured := where $agenda.upcoming "format" "in" (slice "apero" "talk") }}
 
 <section class="home-hero">
   <div class="container home-hero-content">
@@ -25,19 +17,31 @@
   </div>
 </section>
 
-{{ if $hasNextEvent }}
+{{ range first 1 $featured }}
+{{ $nextEvent := .page.Params.event }}
+{{ $start := .start }}
+{{ $eventImage := site.Params.eventPlaceholderImage }}
+{{ $eventImageAlt := site.Params.eventPlaceholderImageAlt | default $nextEvent.name }}
+{{ with index site.Params.eventTypeImages .format }}
+  {{ $eventImage = .image | default $eventImage }}
+  {{ $eventImageAlt = .imageAlt | default $eventImageAlt }}
+{{ end }}
+{{ with $nextEvent.image }}{{ $eventImage = . }}{{ end }}
+{{ with $nextEvent.imageAlt }}{{ $eventImageAlt = . }}{{ end }}
+
+
 <section class="home-next-event" id="prochain-rendez-vous" aria-labelledby="next-event-title">
   <div class="container">
     <article class="next-event-card next-event-card-has-image">
       <div class="next-event-details">
-        <time class="next-event-date"><span>{{ $nextEvent.weekday }}</span><strong>{{ $nextEvent.day }}</strong><span>{{ $nextEvent.month }}</span><b class="next-event-time">{{ $nextEvent.time }}</b></time>
+        <time class="next-event-date"><span>{{ i18n (printf "events.list.weekdays.%s" ($start.Format "Monday")) }}</span><strong>{{ $start.Format "02" }}</strong><span>{{ i18n (printf "events.list.months.%s" ($start.Format "January")) }}</span><b class="next-event-time">{{ $start.Format "15:04" }}</b></time>
         <div>
           <p class="next-event-kicker">{{ i18n "home.homepage.nextEvent.kicker" }}</p>
-          <h2 id="next-event-title">{{ $nextEvent.title }}</h2>
-          {{ with $nextEvent.location }}<p class="next-event-location">{{ . }}</p>{{ end }}
+          <h2 id="next-event-title">{{ $nextEvent.name }}</h2>
+          <p class="next-event-location">{{ $nextEvent.locationName }}{{ with $nextEvent.streetAddress }}, {{ . }}{{ end }}, {{ with $nextEvent.postalCode }}{{ . }} {{ end }}{{ $nextEvent.addressLocality }}</p>
           <p class="next-event-free">{{ i18n "home.homepage.nextEvent.free" }}</p>
         </div>
-        {{ with $nextEvent.url }}<a class="next-event-link" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "home.homepage.nextEvent.link" }}</a>{{ end }}
+        {{ with $nextEvent.url }}<a class="next-event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "home.homepage.nextEvent.link" }}</a>{{ end }}
       </div>
       <div class="next-event-aside">
         <img class="next-event-image" src="{{ $eventImage }}" width="1600" height="900" alt="{{ $eventImageAlt }}" loading="lazy" decoding="async">
