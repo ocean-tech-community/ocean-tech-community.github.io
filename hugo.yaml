@@ -90,7 +90,7 @@ params:
   eventPlaceholderImage: "/images/events/docorga-communaute.webp"
   eventPlaceholderImageAlt: "Des personnes réunies lors d’une soirée Ocean Tech"
   # Photos sélectionnées automatiquement selon le type du prochain rendez-vous.
-  # Une image définie directement dans nextEvent reste prioritaire.
+  # Une image définie directement dans event reste prioritaire.
   eventTypeImages:
     apero:
       image: "/images/events/apero-bobs-beer.jpg"
@@ -98,19 +98,6 @@ params:
     talk:
       image: "/images/events/wikicampers-ux-writing.webp"
       imageAlt: "Une intervenante présente un talk lors d’une soirée Ocean Tech chez Wikicampers"
-  # Ce bloc pilote la carte « Prochain rendez-vous » de l’accueil.
-  # Supprime-le ou laisse un champ obligatoire vide pour masquer la carte.
-  # L’URL est facultative : le lien d’inscription s’affiche seulement si elle est renseignée.
-  nextEvent:
-    # Choix possibles : apero ou talk.
-    type: "apero"
-    weekday: "MAR."
-    day: "12"
-    month: "JANV."
-    time: "18:30"
-    title: "Apéro Ocean Tech"
-    location: "Bob’s Beer Brewpub, 18 rue des Barthes, 64600 Anglet"
-    url: "https://luma.com/6ep541p3"
   cfpUrl: "https://alder-art-bc7.notion.site/bc77aa935f42485697520feff67d2bbd?pvs=105"
   socialMedia:
     linkedin: "https://www.linkedin.com/company/oceantechcommunity"

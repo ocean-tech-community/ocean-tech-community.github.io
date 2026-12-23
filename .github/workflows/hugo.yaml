@@ -2,6 +2,9 @@
 name: Deploy Hugo site to Pages
 
 on:
+  # Régénérer après minuit à Paris, même sans nouveau commit.
+  schedule:
+    - cron: "17 0 * * *"
   push:
     branches:
       - main
