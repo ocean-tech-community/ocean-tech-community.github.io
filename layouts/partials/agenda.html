@@ -1,0 +1,14 @@
+{{/* La publication est indépendante du début de la rencontre. */}}
+{{ $upcoming := slice }}
+{{ $past := slice }}
+{{ range (site.GetPage "/evenements").RegularPages }}
+  {{ $event := .Params.event }}
+  {{ $start := time.AsTime $event.startDate }}
+  {{ $item := dict "page" . "start" $start "format" ($event.type | default "talk") }}
+  {{ if partial "event-ended.html" $event }}
+    {{ $past = $past | append $item }}
+  {{ else }}
+    {{ $upcoming = $upcoming | append $item }}
+  {{ end }}
+{{ end }}
+{{ return (dict "upcoming" (sort $upcoming "start" "asc") "past" (sort $past "start" "desc")) }}

@@ -5,6 +5,18 @@
   </div>
   <div class="container">
     <div class="page-content">
+      <a href="{{ relref . "/agenda" }}">{{ i18n "events.list.back" }}</a>
+      {{ with .Params.event }}
+        {{ if .type }}
+          <p>{{ time.Format ":date_long" .startDate }} · {{ time.Format "15:04" .startDate }}{{ with .endDate }} – {{ time.Format "15:04" . }}{{ end }}<br>
+          {{ .locationName }}, {{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}</p>
+        {{ end }}
+        {{ if partial "event-ended.html" . }}
+          <p>{{ i18n "events.list.ended" }}</p>
+        {{ else }}
+          {{ with .url }}<a class="event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "events.list.register" }}</a>{{ end }}
+        {{ end }}
+      {{ end }}
       {{ with .Params.hostLogo }}
         <div class="event-host-logo{{ with .crop }} event-host-logo--{{ . }}{{ end }}">
           <img src="{{ .image | relURL }}" alt="{{ .alt }}" decoding="async">

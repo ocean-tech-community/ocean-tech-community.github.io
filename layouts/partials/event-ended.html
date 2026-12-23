@@ -1,0 +1,2 @@
+{{ $end := time.AsTime (.endDate | default .startDate) }}
+{{ return (lt ($end.Format "2006-01-02") (now.Format "2006-01-02")) }}
