@@ -59,64 +59,19 @@
       {{ with .Params.gallery }}
         <section class="event-gallery" aria-labelledby="gallery-title">
           <h2 id="gallery-title">{{ i18n "events.gallery" }}</h2>
-          <div class="event-carousel" data-gallery>
-            <div class="event-thumbnails">
+          <div class="event-thumbnails" role="group" data-gallery aria-label="{{ i18n "events.galleryLabel" }}">
             {{ range $index, $photo := . }}
-              <button class="event-thumbnail" type="button" data-gallery-open="{{ $index }}" aria-label="{{ i18n "events.galleryOpen" (dict "number" (add $index 1)) }}">
-                {{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" "thumbnail") }}
+              <button class="event-thumbnail" type="button" data-photo aria-label="{{ i18n "events.galleryOpen" (dict "number" (add $index 1)) }}">
+                {{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" "thumbnail" "gallery" true) }}
               </button>
             {{ end }}
-            </div>
-            <dialog class="event-lightbox" data-gallery-dialog aria-label="{{ i18n "events.galleryLabel" }}">
-              <button type="button" class="event-lightbox-close" data-gallery-close aria-label="{{ i18n "events.galleryClose" }}">×</button>
-              <div class="event-lightbox-viewport">
-              {{ range $index, $photo := . }}
-                <figure class="event-carousel-slide" {{ if ne $index 0 }}hidden{{ end }}>
-                  <template>{{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" "slide" "eager" true) }}</template>
-                </figure>
-              {{ end }}
-              </div>
-              <div class="event-carousel-controls" {{ if eq (len .) 1 }}hidden{{ end }}>
-                <button type="button" class="event-carousel-button" data-gallery-previous aria-label="{{ i18n "events.galleryPrevious" }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14 6-6 6 6 6"/></svg></button>
-                <p aria-live="polite"><span data-gallery-current>1</span> / {{ len . }}</p>
-                <button type="button" class="event-carousel-button" data-gallery-next aria-label="{{ i18n "events.galleryNext" }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m10 6 6 6-6 6"/></svg></button>
-              </div>
-            </dialog>
           </div>
         </section>
       {{ end }}
     </div>
   </div>
 </article>
-{{ if .Params.gallery }}
-<script>
-  document.querySelectorAll('[data-gallery]').forEach((gallery) => {
-    const dialog = gallery.querySelector('[data-gallery-dialog]');
-    const slides = Array.from(gallery.querySelectorAll('.event-carousel-slide'));
-    const current = gallery.querySelector('[data-gallery-current]');
-    let index = 0;
-    const show = (nextIndex) => {
-      index = (nextIndex + slides.length) % slides.length;
-      slides.forEach((slide, slideIndex) => { slide.hidden = slideIndex !== index; });
-      const template = slides[index].querySelector('template');
-      if (template) template.replaceWith(template.content);
-      current.textContent = index + 1;
-    };
-    gallery.querySelectorAll('[data-gallery-open]').forEach((thumbnail) => {
-      thumbnail.addEventListener('click', () => {
-        show(Number(thumbnail.dataset.galleryOpen));
-        dialog.showModal();
-      });
-    });
-    gallery.querySelector('[data-gallery-previous]').addEventListener('click', () => show(index - 1));
-    gallery.querySelector('[data-gallery-next]').addEventListener('click', () => show(index + 1));
-    gallery.querySelector('[data-gallery-close]').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft') show(index - 1);
-      if (event.key === 'ArrowRight') show(index + 1);
-    });
-    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
-  });
-</script>
 {{ end }}
+{{ define "scripts" }}
+  {{ if .Params.gallery }}{{ partial "gallery.html" . }}{{ end }}
 {{ end }}
