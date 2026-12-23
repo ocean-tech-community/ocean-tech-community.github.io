@@ -1,6 +1,6 @@
 ---
 name: ocean-tech-content
-description: Rédiger ou modifier les fiches événement et les articles du blog du site Ocean Tech, avec leur front matter Hugo et leurs visuels.
+description: Annoncer une rencontre dans l’agenda et sur l’accueil Ocean Tech, enrichir une fiche avec un compte rendu, des talks, des supports ou une galerie, rédiger ou actualiser un article du blog Hugo.
 ---
 
 # Contenus Ocean Tech
@@ -11,5 +11,11 @@ la référence adaptée au contenu demandé.
 - Événement : [references/events.md](references/events.md)
 - Article : [references/articles.md](references/articles.md)
 
-Pars d’une fiche existante et vérifie les informations fournies. Signale les
-faits manquants qui empêchent la publication. Vérifie le rendu Hugo après modification.
+1. Cherche d’abord la fiche dans la section concernée. Pour un compte rendu,
+   enrichis l’annonce existante en gardant son nom de fichier, son URL et sa
+   date de publication. Le nom de fichier sert aussi au suivi Umami.
+2. Vérifie les faits et les liens. Signale les informations manquantes qui
+   empêchent la publication. Retire les valeurs fictives des exemples.
+3. Vérifie la page générée et les pages qui la référencent selon les contrôles
+   de la référence choisie. Une compilation réussie peut omettre une page
+   en brouillon ou dont la date de publication est future.
