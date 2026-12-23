@@ -6,6 +6,8 @@ event:
   name: "Soirée Ocean Tech chez SD Worx"
   description: "Deux talks et un temps d’échange entre pairs chez SD Worx à Bayonne."
   startDate: "2026-12-10T18:30:00+01:00"
+  endDate: "2026-12-10T22:45:00+01:00"
+  postalCode: "64100"
   locationName: "SD Worx"
   streetAddress: "52 avenue du 8 Mai 1945"
   addressLocality: "Bayonne"

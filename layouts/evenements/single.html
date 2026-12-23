@@ -1,21 +1,28 @@
 {{ define "main" }}
 <article class="single-page event-page">
   <div class="container">
+    <div class="event-back">
+      <a href="{{ relref . "/agenda" }}"><span aria-hidden="true">←</span> {{ i18n "events.list.back" }}</a>
+    </div>
     <h1>{{ .Title }}</h1>
   </div>
   <div class="container">
     <div class="page-content">
-      <a href="{{ relref . "/agenda" }}">{{ i18n "events.list.back" }}</a>
       {{ with .Params.event }}
-        {{ if .type }}
-          <p>{{ time.Format ":date_long" .startDate }} · {{ time.Format "15:04" .startDate }}{{ with .endDate }} – {{ time.Format "15:04" . }}{{ end }}<br>
-          {{ .locationName }}, {{ .streetAddress }}, {{ .postalCode }} {{ .addressLocality }}</p>
-        {{ end }}
-        {{ if partial "event-ended.html" . }}
-          <p>{{ i18n "events.list.ended" }}</p>
-        {{ else }}
-          {{ with .url }}<a class="event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "events.list.register" }}</a>{{ end }}
-        {{ end }}
+        {{ $venue := .locationName }}
+        <div class="event-info" data-type="{{ .type | default "talk" }}">
+          <div>
+            <time datetime="{{ .startDate }}">{{ time.Format ":date_long" .startDate }}{{ if strings.Contains .startDate "T" }} · {{ time.Format "15:04" .startDate }}{{ end }}</time>
+            {{ with .endDate }} – <time datetime="{{ . }}">{{ time.Format "15:04" . }}</time>{{ end }}
+            <div>
+              {{ with index hugo.Data.lieux $venue }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ $venue }}</a>{{ else }}{{ $venue }}{{ end }}
+              {{ with .streetAddress }} · {{ . }},{{ end }} {{ with .postalCode }}{{ . }} {{ end }}{{ .addressLocality }}
+            </div>
+          </div>
+          {{ if not (partial "event-ended.html" .) }}
+            {{ with .url }}<a class="btn btn-primary" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "events.list.register" }}</a>{{ end }}
+          {{ end }}
+        </div>
       {{ end }}
       {{ with .Params.hostLogo }}
         <div class="event-host-logo{{ with .crop }} event-host-logo--{{ . }}{{ end }}">
@@ -33,7 +40,7 @@
             {{ range . }}
               <article class="talk-card">
                 <h3>{{ .title }}</h3>
-                <p class="talk-speaker">{{ i18n "events.by" }} <a href="{{ .speakerUrl }}" target="_blank" rel="noopener noreferrer">{{ .speaker }}</a></p>
+                <p class="talk-speaker">{{ i18n "events.by" }} {{ if .speakerUrl }}<a href="{{ .speakerUrl }}" target="_blank" rel="noopener noreferrer">{{ .speaker }}</a>{{ else }}{{ .speaker }}{{ end }}</p>
                 {{ range split .abstract "\n\n" }}
                   <p class="talk-abstract">{{ . }}</p>
                 {{ end }}
@@ -69,7 +76,7 @@
                 </figure>
               {{ end }}
               </div>
-              <div class="event-carousel-controls">
+              <div class="event-carousel-controls" {{ if eq (len .) 1 }}hidden{{ end }}>
                 <button type="button" class="event-carousel-button" data-gallery-previous aria-label="{{ i18n "events.galleryPrevious" }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m14 6-6 6 6 6"/></svg></button>
                 <p aria-live="polite"><span data-gallery-current>1</span> / {{ len . }}</p>
                 <button type="button" class="event-carousel-button" data-gallery-next aria-label="{{ i18n "events.galleryNext" }}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m10 6 6 6-6 6"/></svg></button>
@@ -81,6 +88,7 @@
     </div>
   </div>
 </article>
+{{ if .Params.gallery }}
 <script>
   document.querySelectorAll('[data-gallery]').forEach((gallery) => {
     const dialog = gallery.querySelector('[data-gallery-dialog]');
@@ -101,7 +109,12 @@
     gallery.querySelector('[data-gallery-previous]').addEventListener('click', () => show(index - 1));
     gallery.querySelector('[data-gallery-next]').addEventListener('click', () => show(index + 1));
     gallery.querySelector('[data-gallery-close]').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') show(index - 1);
+      if (event.key === 'ArrowRight') show(index + 1);
+    });
     dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
   });
 </script>
+{{ end }}
 {{ end }}

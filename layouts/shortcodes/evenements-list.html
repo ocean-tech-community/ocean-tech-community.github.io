@@ -1,11 +1,13 @@
 {{ $agenda := partial "agenda.html" .Page }}
-<label id="agenda-filter" hidden>{{ i18n "events.list.filter" }}
-  <select>
-    {{ range slice "all" "apero" "talk" "lab" }}
-      <option value="{{ . }}">{{ i18n (printf "events.list.%s" .) }}</option>
-    {{ end }}
-  </select>
-</label>
+<fieldset id="agenda-filter" hidden>
+  <legend class="sr-only">{{ i18n "events.list.filter" }}</legend>
+  {{ range slice "all" "apero" "talk" "lab" }}
+    <label data-type="{{ . }}">
+      <input class="sr-only" type="radio" name="format" value="{{ . }}" {{ if eq . "all" }}checked{{ end }}>
+      <span>{{ i18n (printf "events.list.%s" .) }}</span>
+    </label>
+  {{ end }}
+</fieldset>
 {{ range slice "upcoming" "past" }}
 <section data-agenda>
   <h2>{{ i18n (printf "events.list.%s" .) }}</h2>
@@ -13,7 +15,7 @@
   <p aria-live="polite" {{ if $items }}hidden{{ end }}>{{ i18n "events.list.empty" }}</p>
 <div class="events-list">
   {{ range $items }}
-    <div data-format="{{ .format }}">
+    <div data-type="{{ .format }}">
     <article class="event-card">
       <time class="event-date" datetime="{{ .start.Format "2006-01-02" }}">
         <span>{{ i18n (printf "events.list.weekdays.%s" (.start.Format "Monday")) }}</span>
@@ -34,16 +36,16 @@
 {{ end }}
 <script>
   const filter = document.querySelector('#agenda-filter');
-  const select = filter.querySelector('select');
   function filterEvents() {
+    const format = filter.querySelector(':checked').value;
     document.querySelectorAll('[data-agenda]').forEach(section => {
-      section.querySelectorAll('[data-format]').forEach(card => {
-        card.hidden = select.value !== 'all' && card.dataset.format !== select.value;
+      section.querySelectorAll('[data-type]').forEach(card => {
+        card.hidden = format !== 'all' && card.dataset.type !== format;
       });
-      section.querySelector('p').hidden = !!section.querySelector('[data-format]:not([hidden])');
+      section.querySelector('p').hidden = !!section.querySelector('[data-type]:not([hidden])');
     });
   }
   filter.hidden = false;
-  select.addEventListener('change', filterEvents);
+  filter.addEventListener('change', filterEvents);
   filterEvents();
 </script>

@@ -94,7 +94,6 @@ events:
     talk: Soirées
     lab: Labs
     register: S’inscrire sur Luma
-    ended: Événement terminé
     back: Retour à l’agenda
     weekdays:
       Monday: LUN.
