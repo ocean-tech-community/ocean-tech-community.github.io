@@ -21,7 +21,7 @@ Finalement, nous étions plus de trente.
 
 On avait réservé un coin au Bob’s Beer pour se retrouver autour d’un verre. On a parlé de nos métiers, de nos projets, de nos expériences, et aussi de tout et de rien. Ce premier apéro m’a donné envie de continuer : d’autres personnes avaient envie de ces rencontres.
 
-Depuis, Ocean Tech a pris plusieurs formes. Les apéros permettent de se retrouver simplement, sans programme. Les soirées avec des talks donnent l’occasion de découvrir des expériences concrètes, puis de prolonger les échanges autour d’un verre.
+Depuis, [Ocean Tech](/communaute/) a pris plusieurs formes. Les apéros permettent de se retrouver simplement, sans programme. Les soirées avec des talks donnent l’occasion de découvrir des expériences concrètes, puis de prolonger les échanges autour d’un verre.
 
 Chez Docorga et Wikicampers, nous avons parlé de produit, d’open source, d’UX Writing ou encore de développement avec l’IA. Des sujets différents, avec la même envie de partager ce qu’on apprend dans nos métiers.
 
@@ -31,7 +31,7 @@ Mais ce que je retiens surtout, ce sont les personnes rencontrées près de chez
 
 J’ai lancé Ocean Tech seul, mais Laure, ma compagne, m’aide dans l’ombre depuis longtemps.
 
-Les visuels que tu vois sur les réseaux, les newsletters relues et améliorées, les mails, les relances : elle contribue à beaucoup de choses qui font vivre Ocean Tech. Nous avons récemment officialisé sa place dans l’équipe, mais son implication était déjà bien réelle.
+Les visuels que tu vois sur les réseaux, les newsletters relues et améliorées, les mails, les relances : elle contribue à beaucoup de choses qui font vivre Ocean Tech. Nous avons récemment officialisé sa place dans [l’équipe](/equipe/), mais son implication était déjà bien réelle.
 
 J’ai rencontré Clémence lors des rendez-vous Ocean Tech. Elle m’a plusieurs fois proposé son aide, puis nous avons discuté de son envie de retrouver des occasions de coder avec d’autres personnes.
 
@@ -51,7 +51,7 @@ Aujourd’hui, la participation et les personnes qui reviennent me donnent envie
 
 J’ai assisté à des conférences, j’y ai aussi pris la parole comme speaker et j’ai participé à leur organisation avec Agile Pays Basque. Cette expérience m’a donné envie de recommencer.
 
-Avec Ocean Tech, j’aimerais explorer une conférence autour de la tech et du produit, avec des talks et des ateliers pour partager des retours d’expérience et découvrir d’autres pratiques. Elle viendrait enrichir les rendez-vous du territoire, aux côtés d’initiatives comme Shaka et Agile Pays Basque.
+Avec Ocean Tech, j’aimerais explorer [une conférence autour de la tech et du produit](/conference/), avec des talks et des ateliers pour partager des retours d’expérience et découvrir d’autres pratiques. Elle viendrait enrichir les rendez-vous du territoire, aux côtés d’initiatives comme Shaka et Agile Pays Basque.
 
 Ce projet reste à construire. Avant de nous lancer dans une organisation de cette ampleur, nous voulons comprendre ce qui donnerait envie aux personnes du coin de participer : les sujets, les formats, les choses qu’elles aimeraient apprendre et les conditions qui leur permettraient de venir.
 

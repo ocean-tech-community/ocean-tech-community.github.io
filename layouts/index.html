@@ -35,7 +35,7 @@
         <time class="next-event-date"><span>{{ i18n (printf "events.list.weekdays.%s" ($start.Format "Monday")) }}</span><strong>{{ $start.Format "02" }}</strong><span>{{ i18n (printf "events.list.months.%s" ($start.Format "January")) }}</span><b class="next-event-time">{{ $start.Format "15:04" }}</b></time>
         <div>
           <p class="next-event-kicker">{{ i18n "home.homepage.nextEvent.kicker" }}</p>
-          <h2 id="next-event-title">{{ $nextEvent.name }}</h2>
+          <h2 id="next-event-title"><a href="{{ .page.RelPermalink }}">{{ $nextEvent.name }}</a></h2>
           <p class="next-event-location">{{ $nextEvent.locationName }}{{ with $nextEvent.streetAddress }}, {{ . }}{{ end }}, {{ with $nextEvent.postalCode }}{{ . }} {{ end }}{{ $nextEvent.addressLocality }}</p>
           <p class="next-event-free">{{ i18n "home.homepage.nextEvent.free" }}</p>
         </div>

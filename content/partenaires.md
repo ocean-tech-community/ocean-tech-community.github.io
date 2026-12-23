@@ -10,6 +10,8 @@ On cherche toujours des entreprises locales qui ont envie d’aider Ocean Tech �
 
 On cherche des entreprises prêtes à ouvrir leurs bureaux le temps d’une soirée. C’est l’occasion de faire venir la communauté dans vos locaux, de faire connaître vos équipes, vos projets et votre culture. Si vous recrutez, c’est aussi une manière simple de rencontrer des personnes de la tech et du produit du coin.
 
+Tu peux découvrir les soirées accueillies par [Docorga en mars](/evenements/soiree-docorga-mars-2026/), [Wikicampers](/evenements/soiree-wikicampers-juin-2026/) et [SD Worx](/evenements/soiree-sd-worx-decembre-2026/).
+
 ## Sponsoriser nourriture et boissons
 
 Les pizzas et les boissons permettent de prolonger les échanges après les talks. Nous cherchons des sponsors pour soutenir ce moment convivial et garder les soirées accessibles à toutes et tous.

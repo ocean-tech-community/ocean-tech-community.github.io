@@ -24,9 +24,10 @@ Il n’y a aucun engagement. Propose simplement ton sujet et on te contacte au p
 
 ## Des exemples de talks
 
-- « Introduction à l’UX Writing et son rôle dans un produit ou service digital »
-- « Du brief à l’app : retour d’expérience sur le Spec Driven Development »
-- « Comment faire du produit dans un environnement projet ? »
-- « Pourquoi et comment commencer à contribuer à des projets Open Source »
+- [Introduction à l’UX Writing et son rôle dans un produit ou service digital](/evenements/soiree-wikicampers-juin-2026/)
+- [Du brief à l’app : retour d’expérience sur le Spec Driven Development](/evenements/soiree-wikicampers-juin-2026/)
+- [Comment faire du produit dans un environnement projet ?](/evenements/soiree-docorga-mars-2026/)
+- [Pourquoi et comment commencer à contribuer à des projets Open Source](/evenements/soiree-docorga-mars-2026/)
+- [SaaS / Service : Réussir son go-to-market](/evenements/soiree-sd-worx-decembre-2026/)
 
 {{< cfp-button >}}
