@@ -799,29 +799,34 @@ a {
 .event-thumbnail {
   display: block;
   place-self: center;
-  max-width: 100%;
+  width: 100%;
+  pointer-events: none;
   padding: 0;
-  overflow: hidden;
   border: 0;
-  border-radius: 14px;
   background: transparent;
-  cursor: pointer;
 }
 
 .event-thumbnail img {
-  object-fit: contain;
+  width: auto;
   height: auto;
   display: block;
+  margin: auto;
   max-width: 100%;
   max-height: min(45vh, 360px);
-  border-radius: inherit;
+  border-radius: 14px;
+  pointer-events: auto;
+  cursor: pointer;
 }
 
-.event-gallery .event-thumbnail:hover {
+.event-thumbnail img:hover {
   outline: 2px solid var(--blue);
 }
 
 .event-thumbnail:focus-visible {
+  outline: none;
+}
+
+.event-thumbnail:focus-visible img {
   outline: 3px solid var(--teal);
   outline-offset: 3px;
 }
