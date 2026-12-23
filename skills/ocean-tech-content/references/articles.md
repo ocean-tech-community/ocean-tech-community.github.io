@@ -18,3 +18,5 @@ existante avec son chemin public. L’auteur et la photo sont facultatifs.
 Le visuel sert à la couverture, aux cartes et aux métadonnées sociales.
 `socialImage` et `socialImageAlt` permettent de choisir un autre visuel social.
 Hugo génère le JSON-LD `BlogPosting` depuis les champs disponibles.
+Ajouter `lastmod: 2026-03-05` uniquement si l’article a réellement été mis à
+jour à cette date, après sa publication. Cette date alimente `dateModified`.

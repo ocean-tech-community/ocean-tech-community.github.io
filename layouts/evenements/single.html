@@ -1,8 +1,8 @@
 {{ define "main" }}
 <article class="single-page event-page">
   <div class="container">
-    <div class="event-back">
-      <a href="{{ relref . "/agenda" }}"><span aria-hidden="true">←</span> {{ i18n "events.list.back" }}</a>
+    <div class="page-back event-back">
+      {{ partial "back-link.html" (dict "href" (relref . "/agenda") "label" (i18n "events.list.back")) }}
     </div>
     <h1>{{ .Title }}</h1>
   </div>

@@ -22,6 +22,7 @@ navigation:
   blog: Le blog
 articles:
   all: Tous les articles
+  breadcrumb: Articles
 footer:
   links: Liens utiles
   discover: Découvrir

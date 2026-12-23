@@ -63,6 +63,9 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
   locales, le chemin `/images/…` correspond à `assets/images/…`. Les originaux
   restent publics grâce au montage dans `hugo.yaml`. Ne pas les dupliquer dans
   `static/`. Garder les icônes et les cartes sociales statiques.
+- Pour les articles, suivre la référence `skills/ocean-tech-content/references/articles.md`.
+  Ajouter `lastmod` uniquement lors d’une vraie mise à jour éditoriale, avec une
+  date postérieure à la publication. BlogPosting utilise ce champ s’il est renseigné.
 - Réutiliser `layouts/partials/photo.html` dans les modèles. Les profils de
   largeur et la qualité WebP sont dans `params.photos` de `hugo.yaml`.
   Hugo génère les variantes à la compilation. Ne pas les versionner.

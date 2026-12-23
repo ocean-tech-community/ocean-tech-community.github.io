@@ -99,7 +99,31 @@
     "about" (dict "@id" (printf "%s#organization" .Site.BaseURL))
     "inLanguage" "fr-FR"
   }}
+  {{ $breadcrumbs := slice }}
+  {{ if and .IsPage (or (eq .Section "evenements") (eq .Section "articles")) }}
+    {{ $parent := .Site.GetPage "/agenda" }}
+    {{ $parentName := i18n "navigation.agenda" }}
+    {{ if eq .Section "articles" }}
+      {{ $parent = .Site.GetPage "/articles" }}
+      {{ $parentName = i18n "articles.breadcrumb" }}
+    {{ end }}
+    {{ $breadcrumb := dict
+      "@type" "BreadcrumbList"
+      "@id" (printf "%s#breadcrumb" .Permalink)
+      "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" (i18n "footer.home") "item" .Site.Home.Permalink)
+        (dict "@type" "ListItem" "position" 2 "name" $parentName "item" $parent.Permalink)
+        (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)
+      )
+    }}
+    {{ $breadcrumbs = $breadcrumbs | append $breadcrumb }}
+    {{ $webPage = merge $webPage (dict "breadcrumb" (dict "@id" (printf "%s#breadcrumb" .Permalink))) }}
+  {{ end }}
+  {{ if and .IsPage (eq .Section "articles") }}
+    {{ $webPage = merge $webPage (dict "mainEntity" (dict "@id" (printf "%s#article" .Permalink))) }}
+  {{ end }}
   {{ $schemaGraph := slice $organization $website $webPage }}
+  {{ range $breadcrumbs }}{{ $schemaGraph = $schemaGraph | append . }}{{ end }}
   {{ $siteBaseURL := .Site.BaseURL }}
   {{ $page := . }}
   {{ with .Params.event }}
@@ -149,9 +173,16 @@
       "headline" .Title
       "description" $description
       "datePublished" (.Date.Format "2006-01-02")
+      "publisher" (dict "@id" (printf "%s#organization" .Site.BaseURL))
+      "inLanguage" "fr-FR"
     }}
     {{ with .Params.image }}{{ $article = merge $article (dict "image" (. | absURL)) }}{{ end }}
     {{ with .Params.author }}{{ $article = merge $article (dict "author" (dict "@type" "Person" "name" .)) }}{{ end }}
+    {{ if isset .Params "lastmod" }}
+      {{ if gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+        {{ $article = merge $article (dict "dateModified" (.Lastmod.Format "2006-01-02")) }}
+      {{ end }}
+    {{ end }}
     {{ $schemaGraph = $schemaGraph | append $article }}
   {{ end }}
   {{ $schema := dict "@context" "https://schema.org" "@graph" $schemaGraph }}

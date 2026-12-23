@@ -688,22 +688,32 @@ a {
 
 .event-back {
   margin-bottom: 0.75rem;
+}
+
+.page-back {
   color: var(--muted);
   font-size: 0.9rem;
 }
 
-.event-back a {
-  display: inline-block;
+.page-back a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
   padding: 0.25rem 0;
 }
 
-.event-back a:hover,
-.event-back a:focus-visible {
+.page-back a:hover,
+.page-back a:focus-visible {
   color: var(--blue);
+}
+
+.page-back a:hover span,
+.page-back a:focus-visible span {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
+.page-back a:focus-visible,
 .event-page a:focus-visible {
   outline: 3px solid var(--teal);
   outline-offset: 3px;
@@ -727,9 +737,13 @@ a {
 .event-info time { font-weight: 700; }
 .event-info .btn-primary { color: var(--blue-deep); text-decoration: none; }
 
+.article-page .page-content,
+.event-introduction {
+  font-size: 1.1rem;
+}
+
 .event-introduction {
   margin-bottom: 1rem;
-  font-size: 1.1rem;
 }
 
 .event-introduction > p {
