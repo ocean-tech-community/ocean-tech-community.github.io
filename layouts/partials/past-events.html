@@ -1,0 +1,19 @@
+{{/* L’agenda fournit les rencontres passées dans l’ordre décroissant. */}}
+{{ $agenda := partial "agenda.html" .page }}
+{{ $items := slice }}
+{{ range $agenda.past }}
+  {{ if and (eq .format $.format) (ne .page.RelPermalink $.page.RelPermalink) }}
+    {{ $items = $items | append . }}
+  {{ end }}
+{{ end }}
+{{ with first 2 $items }}
+  <section class="past-events">
+    {{ if eq $.heading "h2" }}<h2>{{ i18n (printf "events.pastSuggestions.%s" $.format) }}</h2>
+    {{ else }}<h3>{{ i18n (printf "events.pastSuggestions.%s" $.format) }}</h3>{{ end }}
+    <ul>
+      {{ range . }}
+        <li><a class="event-link" href="{{ .page.RelPermalink }}">{{ .page.Title }}</a> · <time datetime="{{ .start.Format "2006-01-02" }}">{{ .start.Format "02/01/2006" }}</time> · {{ .page.Params.event.locationName }}</li>
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}

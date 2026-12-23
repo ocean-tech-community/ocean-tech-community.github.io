@@ -68,6 +68,10 @@
           </div>
         </section>
       {{ end }}
+      {{ $format := .Params.event.type | default "talk" }}
+      {{ if in (slice "talk" "lab") $format }}
+        {{ partial "past-events.html" (dict "page" . "format" $format "heading" "h2") }}
+      {{ end }}
     </div>
   </div>
 </article>

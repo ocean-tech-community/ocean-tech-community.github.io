@@ -41,6 +41,11 @@ footer:
   social:
     ariaLabel: Réseaux sociaux
 faq:
+  explore:
+    before: Pour préparer ta venue, consulte
+    agenda: les dates dans l’agenda
+    and: ou découvre
+    formats: les différents formats
   alone:
     question: Puis-je venir seul·e ?
     answer: Oui, bien sûr. La plupart des personnes viennent justement pour rencontrer du monde. Les apéros sont pensés pour permettre des échanges informels, même si tu ne connais encore personne.
@@ -59,6 +64,9 @@ faq:
     beforeLink: Oui. Une entreprise ou une organisation locale peut accueillir une soirée ou un Lab, soutenir le moment convivial, partager une expertise ou aider à faire connaître la communauté. Découvre les différentes possibilités sur la page
     link: Partenaires
 events:
+  pastSuggestions:
+    talk: Dernières soirées passées
+    lab: Derniers Labs passés
   types:
     ariaLabel: "Les trois formats d’événements Ocean Tech"
     evenings:
@@ -252,6 +260,8 @@ community:
   meetings:
     title: Des rencontres qui comptent
     text: "On se retrouve autour d’apéros, de soirées avec des talks et de Labs en petit comité pour pratiquer, expérimenter et apprendre entre pairs."
+    articleBefore: Pour revenir sur les débuts de la communauté, découvre
+    articleLink: le récit de notre première année
   gallery:
     label: Photos de rencontres Ocean Tech
     caption: Quelques moments partagés lors des soirées Ocean Tech.

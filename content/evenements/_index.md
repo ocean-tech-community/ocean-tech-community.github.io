@@ -30,6 +30,8 @@ Tu as une expérience à partager, un projet qui t’a appris quelque chose ou u
 
 Tu veux en savoir plus avant de proposer ? Consulte la page [Devenir speaker](/devenir-speaker/).
 
+{{< past-events format="talk" >}}
+
 ## Les Labs Ocean Tech
 
 > La tech s’apprend aussi en la pratiquant, ensemble.
@@ -62,6 +64,8 @@ Les Labs s’adressent actuellement surtout aux profils techniques : il faut dé
 Les places sont limitées pour préserver la qualité des échanges. La jauge de chaque Lab est indiquée sur sa page d’inscription. Si tu ne peux plus venir, pense à te désinscrire pour libérer une place. Les sessions de pratique durent généralement entre une et deux heures. Elles peuvent être accueillies dans les locaux d’entreprises, coworkings ou autres structures disposant de tables, de prises électriques, d’un Wi-Fi correct et, idéalement, d’un écran.
 
 Un apéro participatif permet aussi de démarrer la rencontre simplement : chacun·e peut apporter quelque chose à boire ou à grignoter. Les premières éditions serviront enfin à ajuster le format avec les retours de la communauté.
+
+{{< past-events format="lab" >}}
 
 ## Questions pratiques
 
