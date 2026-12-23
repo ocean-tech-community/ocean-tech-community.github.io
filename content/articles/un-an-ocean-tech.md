@@ -5,8 +5,6 @@ date: 2026-10-13
 author: "Arnaud Langlade"
 image: "/images/events/apero-bobs-beer.jpg"
 imageAlt: "Des membres de la communauté Ocean Tech réunis au Bob’s Beer à Anglet"
-socialImage: "/images/events/apero-bobs-beer.jpg"
-socialImageAlt: "Des membres de la communauté Ocean Tech réunis au Bob’s Beer à Anglet"
 ---
 
 Il y a un an, je lançais le premier événement Ocean Tech. Avec une idée simple : créer un point de rencontre pour les personnes qui travaillent dans la tech et le produit sur la côte basco-landaise.

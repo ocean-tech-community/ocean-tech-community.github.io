@@ -46,6 +46,8 @@ locaux, avec une communication inclusive et sans posture marketing excessive.
 
 ## Contenu et événements
 
+- Pour rédiger ou modifier une fiche événement ou un article, lire le skill
+  [Ocean Tech Content](skills/ocean-tech-content/SKILL.md) et sa référence dédiée.
 - Les pages éditoriales se trouvent dans `content/*.md`.
 - Les événements sont dans `content/evenements/*.md` ; leurs photos vont dans
   `assets/images/events/`. Déposer uniquement l’original (JPEG, PNG ou WebP).

@@ -13,6 +13,8 @@ event:
   addressLocality: "Bayonne"
   addressCountry: "FR"
   url: "https://luma.com/94l89teo"
+  image: "/images/events/soiree-sd-worx-decembre-2026-06.webp"
+  imageAlt: "Un intervenant présente son sujet devant une diapositive bleue."
 talks:
   - title: "SaaS / Service : Réussir son go-to-market"
     speaker: "Fabien Paupier"

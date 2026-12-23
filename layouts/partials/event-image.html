@@ -1,0 +1,10 @@
+{{- /* Une seule paire image et texte alternatif pour tous les usages événement. */ -}}
+{{- $event := .Params.event -}}
+{{- $image := index site.Params.eventTypeImages ($event.type | default "talk") | default dict -}}
+{{- with $event.image -}}
+  {{- $image = dict "image" . "imageAlt" $event.imageAlt -}}
+{{- end -}}
+{{- if and $image.image (not $image.imageAlt) -}}
+  {{- errorf "Image et imageAlt requis pour le format de %s" .File.Path -}}
+{{- end -}}
+{{- return $image -}}

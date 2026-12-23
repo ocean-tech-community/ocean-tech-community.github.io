@@ -18,8 +18,6 @@ Chaque mois, on se retrouve au Bob’s Beer, à Anglet, pour un apéro sans prog
 
 Le Bob’s Beer se trouve au 18 rue des Barthes, à Anglet. Le lieu est central, avec un parking à proximité, et accessible en bus : ligne 3 depuis Saint-Jean-de-Luz, ligne T1 depuis Bayonne et Biarritz. Viens comme tu es, même si tu ne connais encore personne.
 
-{{< meetup-button >}}
-
 ## Les soirées
 
 > Écouter des expériences vécues et prolonger la discussion autour d’un verre.

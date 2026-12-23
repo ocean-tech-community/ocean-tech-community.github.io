@@ -1,6 +1,11 @@
 {{ define "main" }}
 {{ $agenda := partial "agenda.html" . }}
-{{ $featured := where $agenda.upcoming "format" "in" (slice "apero" "talk") }}
+{{ $featured := slice }}
+{{ range $agenda.upcoming }}
+  {{ if in (slice "apero" "talk") .page.Params.event.type }}
+    {{ $featured = $featured | append . }}
+  {{ end }}
+{{ end }}
 
 <section class="home-hero">
   <div class="container home-hero-content">
@@ -20,14 +25,7 @@
 {{ range first 1 $featured }}
 {{ $nextEvent := .page.Params.event }}
 {{ $start := .start }}
-{{ $eventImage := site.Params.eventPlaceholderImage }}
-{{ $eventImageAlt := site.Params.eventPlaceholderImageAlt | default $nextEvent.name }}
-{{ with index site.Params.eventTypeImages .format }}
-  {{ $eventImage = .image | default $eventImage }}
-  {{ $eventImageAlt = .imageAlt | default $eventImageAlt }}
-{{ end }}
-{{ with $nextEvent.image }}{{ $eventImage = . }}{{ end }}
-{{ with $nextEvent.imageAlt }}{{ $eventImageAlt = . }}{{ end }}
+{{ $eventImage := partial "event-image.html" .page }}
 
 
 <section class="home-next-event" id="prochain-rendez-vous" aria-labelledby="next-event-title">
@@ -44,7 +42,7 @@
         {{ with $nextEvent.url }}<a class="next-event-link" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "home.homepage.nextEvent.link" }}</a>{{ end }}
       </div>
       <div class="next-event-aside">
-        {{ partial "photo.html" (dict "src" $eventImage "alt" $eventImageAlt "profile" "card" "class" "next-event-image") }}
+        {{ partial "photo.html" (dict "src" $eventImage.image "alt" $eventImage.imageAlt "profile" "card" "class" "next-event-image") }}
       </div>
     </article>
   </div>

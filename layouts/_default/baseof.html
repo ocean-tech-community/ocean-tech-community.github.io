@@ -15,6 +15,20 @@
   {{ $description := .Description | default .Site.Params.description }}
   {{ $socialImage := .Params.socialImage | default .Site.Params.socialImage }}
   {{ $socialImageAlt := .Params.socialImageAlt | default .Site.Params.socialImageAlt }}
+  {{ $organizationImage := $socialImage }}
+  {{ if .Params.event }}
+    {{ $image := partial "event-image.html" . }}
+    {{ $socialImage = $image.image | default "" }}
+    {{ $socialImageAlt = $image.imageAlt | default "" }}
+  {{ else if and .IsPage (eq .Section "articles") }}
+    {{ if .Params.socialImage }}
+      {{ $socialImage = .Params.socialImage }}
+      {{ $socialImageAlt = .Params.socialImageAlt | default "" }}
+    {{ else if .Params.image }}
+      {{ $socialImage = .Params.image }}
+      {{ $socialImageAlt = .Params.imageAlt | default "" }}
+    {{ end }}
+  {{ end }}
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <meta name="description" content="{{ $description }}">
@@ -56,7 +70,7 @@
     "name" "Ocean Tech"
     "url" .Site.BaseURL
     "logo" ("/images/logo.png" | absURL)
-    "image" ($socialImage | absURL)
+    "image" ($organizationImage | absURL)
     "description" .Site.Params.description
     "sameAs" $sameAs
     "areaServed" (slice
@@ -87,7 +101,16 @@
   }}
   {{ $schemaGraph := slice $organization $website $webPage }}
   {{ $siteBaseURL := .Site.BaseURL }}
+  {{ $page := . }}
   {{ with .Params.event }}
+    {{ $image := partial "event-image.html" $page }}
+    {{ $address := dict
+      "@type" "PostalAddress"
+      "streetAddress" (.streetAddress | default "")
+      "addressLocality" .addressLocality
+      "addressCountry" .addressCountry
+    }}
+    {{ with .postalCode }}{{ $address = merge $address (dict "postalCode" .) }}{{ end }}
     {{ $event := dict
       "@type" "Event"
       "name" .name
@@ -97,18 +120,39 @@
       "location" (dict
         "@type" "Place"
         "name" .locationName
-        "address" (dict
-          "@type" "PostalAddress"
-          "streetAddress" (.streetAddress | default "")
-          "addressLocality" .addressLocality
-          "addressCountry" .addressCountry
-        )
+        "address" $address
       )
       "organizer" (dict "@id" (printf "%s#organization" $siteBaseURL))
-      "url" .url
+      "url" $page.Permalink
     }}
+    {{ with $image.image }}{{ $event = merge $event (dict "image" (. | absURL)) }}{{ end }}
     {{ with .endDate }}{{ $event = merge $event (dict "endDate" .) }}{{ end }}
+    {{ with .url }}{{ $event = merge $event (dict "offers" (dict "@type" "Offer" "url" .)) }}{{ end }}
+    {{ $performers := slice }}
+    {{ $names := slice }}
+    {{ range $page.Params.talks }}
+      {{ if and .speaker (not (in $names .speaker)) }}
+        {{ $person := dict "@type" "Person" "name" .speaker }}
+        {{ with .speakerUrl }}{{ $person = merge $person (dict "sameAs" .) }}{{ end }}
+        {{ $performers = $performers | append $person }}
+        {{ $names = $names | append .speaker }}
+      {{ end }}
+    {{ end }}
+    {{ if $performers }}{{ $event = merge $event (dict "performer" $performers) }}{{ end }}
     {{ $schemaGraph = $schemaGraph | append $event }}
+  {{ end }}
+  {{ if and .IsPage (eq .Section "articles") }}
+    {{ $article := dict
+      "@type" "BlogPosting"
+      "@id" (printf "%s#article" .Permalink)
+      "mainEntityOfPage" (dict "@id" (printf "%s#webpage" .Permalink))
+      "headline" .Title
+      "description" $description
+      "datePublished" (.Date.Format "2006-01-02")
+    }}
+    {{ with .Params.image }}{{ $article = merge $article (dict "image" (. | absURL)) }}{{ end }}
+    {{ with .Params.author }}{{ $article = merge $article (dict "author" (dict "@type" "Person" "name" .)) }}{{ end }}
+    {{ $schemaGraph = $schemaGraph | append $article }}
   {{ end }}
   {{ $schema := dict "@context" "https://schema.org" "@graph" $schemaGraph }}
   <script type="application/ld+json">
