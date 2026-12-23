@@ -1,0 +1,29 @@
+{{- $profile := index site.Params.photos.profiles (.profile | default "card") -}}
+{{- $src := .src -}}
+{{- $candidates := slice -}}
+{{- /* Les portraits GitHub sont affichés en carré de 72 px. */ -}}
+{{- $width := 72 -}}
+{{- $height := 72 -}}
+{{- if not (urls.Parse $src).IsAbs -}}
+  {{- $original := resources.Get (strings.TrimPrefix "/" $src) -}}
+  {{- if not $original }}{{ errorf "Photo introuvable : %s" $src }}{{ end -}}
+  {{- $width = $original.Width -}}
+  {{- $height = $original.Height -}}
+  {{- range $profile.widths -}}
+    {{- $w := math.Min . $width | int -}}
+    {{- $image := $original -}}
+    {{- if or (lt $w $width) (ne $original.MediaType.SubType "webp") -}}
+      {{- $image = $original.Resize (printf "%dx webp q%d" $w site.Params.photos.quality) -}}
+    {{- end -}}
+    {{- $src = $image.RelPermalink -}}
+    {{- $candidates = $candidates | append (printf "%s %dw" $src $w) -}}
+    {{- if eq $w $width }}{{ break }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<img{{ with .class }} class="{{ . }}"{{ end }}
+  {{- if $candidates }} sizes="{{ $profile.sizes }}" srcset="{{ delimit $candidates ", " }}"{{ end }}
+  src="{{ $src }}" width="{{ $width }}" height="{{ $height }}" alt="{{ .alt }}"
+  {{- if .priority }} fetchpriority="high"{{ else if not .eager }} loading="lazy"{{ end }} decoding="async">
+{{- if .gallery }}
+  <template>{{ partial "photo.html" (dict "src" .src "alt" .alt "profile" "slide" "eager" true) }}</template>
+{{- end }}

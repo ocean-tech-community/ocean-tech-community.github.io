@@ -19,8 +19,8 @@
     </div>
     <div class="home-hero-illustration">
       <div class="home-hero-photo-shapes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-      <div class="home-hero-photo-main"><img src="/images/events/docorga-communaute.webp" width="1600" height="900" alt="{{ i18n "home.homepage.images.mainAlt" }}"></div>
-      <div class="home-hero-photo-secondary"><img src="/images/events/docorga-produit.webp" width="1600" height="900" alt="{{ i18n "home.homepage.images.secondaryAlt" }}"></div>
+      <div class="home-hero-photo-main">{{ partial "photo.html" (dict "src" "/images/events/docorga-communaute.webp" "alt" (i18n "home.homepage.images.mainAlt") "profile" "card" "priority" true) }}</div>
+      <div class="home-hero-photo-secondary">{{ partial "photo.html" (dict "src" "/images/events/docorga-produit.webp" "alt" (i18n "home.homepage.images.secondaryAlt") "profile" "secondary" "eager" true) }}</div>
     </div>
   </div>
 </section>
@@ -40,7 +40,7 @@
         {{ with $nextEvent.url }}<a class="next-event-link" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "home.homepage.nextEvent.link" }}</a>{{ end }}
       </div>
       <div class="next-event-aside">
-        <img class="next-event-image" src="{{ $eventImage }}" width="1600" height="900" alt="{{ $eventImageAlt }}" loading="lazy" decoding="async">
+        {{ partial "photo.html" (dict "src" $eventImage "alt" $eventImageAlt "profile" "card" "class" "next-event-image") }}
       </div>
     </article>
   </div>
@@ -76,7 +76,7 @@
     </div>
     <div class="format-grid">
       <article class="format-card">
-        <img src="/images/events/apero-bobs-beer.jpg" width="4032" height="2268" alt="{{ i18n "home.homepage.formats.apero.imageAlt" }}" loading="lazy" decoding="async">
+        {{ partial "photo.html" (dict "src" "/images/events/apero-bobs-beer.jpg" "alt" (i18n "home.homepage.formats.apero.imageAlt") "profile" "card") }}
         <div class="format-card-content">
           <p class="format-frequency">{{ i18n "home.homepage.formats.apero.frequency" }}</p>
           <h3>{{ i18n "home.homepage.formats.apero.title" }}</h3>
@@ -84,7 +84,7 @@
         </div>
       </article>
       <article class="format-card">
-        <img src="/images/events/wikicampers-ux-writing.webp" width="1600" height="900" alt="{{ i18n "home.homepage.formats.talks.imageAlt" }}" loading="lazy" decoding="async">
+        {{ partial "photo.html" (dict "src" "/images/events/wikicampers-ux-writing.webp" "alt" (i18n "home.homepage.formats.talks.imageAlt") "profile" "card") }}
         <div class="format-card-content">
           <p class="format-frequency">{{ i18n "home.homepage.formats.talks.frequency" }}</p>
           <h3>{{ i18n "home.homepage.formats.talks.title" }}</h3>
@@ -92,7 +92,7 @@
         </div>
       </article>
       <article class="format-card">
-        <img src="/images/events/docorga-communaute.webp" width="1600" height="900" alt="{{ i18n "home.homepage.formats.labs.imageAlt" }}" loading="lazy" decoding="async">
+        {{ partial "photo.html" (dict "src" "/images/events/docorga-communaute.webp" "alt" (i18n "home.homepage.formats.labs.imageAlt") "profile" "card") }}
         <div class="format-card-content">
           <p class="format-frequency">{{ i18n "home.homepage.formats.labs.frequency" }}</p>
           <h3>{{ i18n "home.homepage.formats.labs.title" }}</h3>

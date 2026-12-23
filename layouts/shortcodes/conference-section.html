@@ -12,11 +12,11 @@
     </div>
     {{ if eq $kind "intro" }}
       <figure class="conference-photo conference-intro-photo">
-        <img src="/images/events/docorga-communaute.webp" width="1600" height="900" alt="{{ i18n "home.homepage.images.mainAlt" }}" decoding="async">
+        {{ partial "photo.html" (dict "src" "/images/events/docorga-communaute.webp" "alt" (i18n "home.homepage.images.mainAlt") "profile" "conference" "eager" true) }}
       </figure>
     {{ else if eq $kind "sharing" }}
       <figure class="conference-photo conference-sharing-photo">
-        <img src="/images/events/wikicampers-ux-writing.webp" width="1600" height="900" alt="{{ i18n "home.homepage.formats.talks.imageAlt" }}" loading="lazy" decoding="async">
+        {{ partial "photo.html" (dict "src" "/images/events/wikicampers-ux-writing.webp" "alt" (i18n "home.homepage.formats.talks.imageAlt") "profile" "conference") }}
       </figure>
     {{ end }}
   </div>
