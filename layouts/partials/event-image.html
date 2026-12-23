@@ -1,17 +1,10 @@
 {{- /* Une seule paire image et texte alternatif pour tous les usages événement. */ -}}
 {{- $event := .Params.event -}}
-{{- $type := $event.type | default "talk" -}}
-{{- if not (in (slice "apero" "talk" "lab") $type) }}
-  {{- errorf "Format événement inconnu dans %s : %s" .File.Path $type -}}
-{{- end -}}
-{{- $image := dict -}}
-{{- if ne $type "lab" -}}
-  {{- $image = index site.Params.eventTypeImages $type | default dict -}}
-{{- end -}}
+{{- $image := index site.Params.eventTypeImages ($event.type | default "talk") | default dict -}}
 {{- with $event.image -}}
   {{- $image = dict "image" . "imageAlt" $event.imageAlt -}}
 {{- end -}}
-{{- if or (and (ne $type "lab") (not $image.image)) (and $image.image (not $image.imageAlt)) -}}
+{{- if and $image.image (not $image.imageAlt) -}}
   {{- errorf "Image et imageAlt requis pour le format de %s" .File.Path -}}
 {{- end -}}
 {{- return $image -}}
