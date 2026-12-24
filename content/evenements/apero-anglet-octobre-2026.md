@@ -14,6 +14,11 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/3ojwbkib"
+gallery:
+  - image: "/images/events/apero-anglet-octobre-2026-01.jpg"
+    alt: "Les participant·es discutent en petits groupes près des fenêtres du Bob’s Beer."
+  - image: "/images/events/apero-anglet-octobre-2026-02.jpg"
+    alt: "Des groupes échangent le long de la rambarde de la mezzanine, face au mur rayé."
 ---
 
 Après le premier Lab du mois, on a proposé un apéro à Anglet. Cette fois, la soirée était consacrée aux discussions libres autour de la tech et du produit.
