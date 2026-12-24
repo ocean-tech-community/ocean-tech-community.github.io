@@ -1,0 +1,6 @@
+{{- $href := relURL . -}}
+{{- if hugo.IsProduction -}}
+  {{- $style := resources.Get . | minify | fingerprint -}}
+  {{- $href = $style.RelPermalink -}}
+{{- end -}}
+<link rel="stylesheet" href="{{ $href }}">
