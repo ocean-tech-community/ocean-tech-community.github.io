@@ -16,4 +16,4 @@ event:
   url: "https://mobilizon.fr/events/60bbc627-545d-43d5-8a29-99e4f6e1a022"
 ---
 
-Après la pause de fin d’année, on s’est retrouvé au Bob’s Beer pour le troisième rendez-vous Ocean Tech. L’occasion de faire connaissance et de partager nos expériences autour d’un verre.
+Pour ce troisième rendez-vous, on s’est retrouvé au Bob’s Beer. L’idée reste de permettre aux personnes qui travaillent dans la tech et le produit sur la côte basco-landaise de se rencontrer, qu’elles soient freelances ou salariées, sur place ou à distance.
