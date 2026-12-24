@@ -14,6 +14,11 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/n0iouyrb"
+gallery:
+  - image: "/images/events/apero-anglet-mai-2026-01.jpg"
+    alt: "Plusieurs groupes échangent autour des tables hautes face au bar."
+  - image: "/images/events/apero-anglet-mai-2026-02.jpg"
+    alt: "Discussion au comptoir sous les lettres lumineuses du Bob’s Beer."
 ---
 
 À Bayonne, Anglet et Biarritz, on peut travailler dans le même domaine sans jamais se croiser. Pour la septième rencontre Ocean Tech, on a proposé de se retrouver au Bob’s Beer, que tu sois freelance ou salarié·e.

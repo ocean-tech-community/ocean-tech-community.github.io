@@ -14,6 +14,13 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://mobilizon.fr/events/6610b06d-b941-42a6-883f-8fcbdc84c786"
+gallery:
+  - image: "/images/events/apero-anglet-novembre-2025-01.jpg"
+    alt: "Deux personnes se saluent au milieu des groupes devant les cuves."
+  - image: "/images/events/apero-anglet-novembre-2025-02.jpg"
+    alt: "Les participant·es discutent près des cuves de brassage."
+  - image: "/images/events/apero-anglet-novembre-2025-03.jpg"
+    alt: "Une bande de papier sur la table indique la réservation Ocean Tech."
 ---
 
 Après le premier apéro, Ocean Tech a fait l’objet d’un article dans Placéco. Pour ce deuxième rendez-vous, on s’est retrouvé au Bob’s Beer pour poursuivre les échanges autour de la tech et du produit.

@@ -14,6 +14,13 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/mw1houxf"
+gallery:
+  - image: "/images/events/apero-anglet-avril-2026-01.jpg"
+    alt: "Les participant·es se retrouvent à l’étage près de la fresque d’astronaute."
+  - image: "/images/events/apero-anglet-avril-2026-02.jpg"
+    alt: "Des groupes discutent entre la rambarde de la mezzanine et la cuisine."
+  - image: "/images/events/apero-anglet-avril-2026-03.jpg"
+    alt: "Les tables hautes de la mezzanine entourées de participant·es."
 ---
 
 Pour cette sixième rencontre, on s’est donné rendez-vous au Bob’s Beer pour faire connaissance et parler de la suite d’Ocean Tech autour d’un verre.

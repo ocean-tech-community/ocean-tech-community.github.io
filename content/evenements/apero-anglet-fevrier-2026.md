@@ -14,6 +14,9 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://mobilizon.fr/events/e87e67f4-d552-47f4-8543-3c9f7a78f7c2"
+gallery:
+  - image: "/images/events/apero-anglet-fevrier-2026-01.jpg"
+    alt: "Plusieurs groupes discutent devant le grand écran du bar."
 ---
 
 Pour cette quatrième rencontre, on s’est donné rendez-vous dès 18 h 30 au Bob’s Beer. Plusieurs personnes nous avaient dit qu’après une journée de travail sur le BAB, attendre 19 h était un peu long. On a avancé l’heure pour faciliter les arrivées après le boulot.

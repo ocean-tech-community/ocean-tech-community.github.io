@@ -23,11 +23,17 @@ talks:
     abstract: "À partir de cas concrets, ce talk explore les données que nous partageons avec les outils d’IA et les réflexes simples qui permettent d’en faire un usage plus éclairé."
 gallery:
   - image: "/images/events/docorga-septembre-2026-public.webp"
-    alt: "Les participant·es écoutent un talk lors de la soirée Ocean Tech chez Docorga."
+    alt: "Les participant·es suivent la présentation dans les bureaux de Docorga."
+  - image: "/images/events/soiree-docorga-septembre-2026-02.jpg"
+    alt: "Présentation de Docorga devant les premiers rangs."
+  - image: "/images/events/soiree-docorga-septembre-2026-03.jpg"
+    alt: "Nahia Gorrichon présente son talk sur l’IA et les données personnelles."
   - image: "/images/events/docorga-septembre-2026-talk.webp"
-    alt: "Une intervenante présente son talk devant la communauté Ocean Tech réunie chez Docorga."
+    alt: "Le public écoute Nahia Gorrichon, debout à côté de l’écran."
   - image: "/images/events/docorga-septembre-2026-apero.webp"
-    alt: "Les participant·es échangent autour d’un apéro après les talks chez Docorga."
+    alt: "Après les talks, les participant·es échangent autour des grandes tables en bois."
+  - image: "/images/events/soiree-docorga-septembre-2026-06.jpg"
+    alt: "Conversations près du mur végétal pendant l’apéro."
 ---
 
 Le 22 septembre 2026, la communauté Ocean Tech s’est retrouvée chez [Docorga à Bayonne](https://luma.com/yr1zyygr) pour une soirée autour de Shaka et des usages de l’IA. Franck Dupont a présenté la conférence tech Shaka, puis Nahia Gorrichon a partagé des exemples de données que nous confions aux outils d’intelligence artificielle et des réflexes pour les utiliser avec discernement. La soirée s’est poursuivie autour de pizzas et de boissons offertes par [Seyos](https://www.seyos.fr/).

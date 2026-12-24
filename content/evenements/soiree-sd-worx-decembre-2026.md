@@ -31,18 +31,20 @@ talks:
       L’IA ne change pas cette mission. En revanche, elle nous oblige à reconsidérer presque tout ce qui se passe entre les deux : qui comprend le problème, qui décide, qui exécute, qui vérifie et qui assume le résultat. À travers une plongée dans les "AI Software Factories", nous explorerons cette révolution paradoxale : revenir aux fondamentaux du logiciel tout en remettant profondément en question la manière de le fabriquer.
     slidesUrl: "https://speakerdeck.com/lilobase/lesscodingmoreengineeringoceantech26"
 gallery:
+  - image: "/images/events/soiree-sd-worx-decembre-2026-01.jpg"
+    alt: "Un intervenant s’adresse aux participant·es installé·es sur les chaises et les gradins."
   - image: "/images/events/soiree-sd-worx-decembre-2026-01.webp"
-    alt: "Une intervenante prend la parole à côté de l’écran de présentation."
-  - image: "/images/events/soiree-sd-worx-decembre-2026-02.webp"
-    alt: "Vue d’ensemble du public assis face à l’écran chez SD Worx."
-  - image: "/images/events/soiree-sd-worx-decembre-2026-03.webp"
-    alt: "Un intervenant s’adresse aux participant·es réuni·es pour le talk."
-  - image: "/images/events/soiree-sd-worx-decembre-2026-04.webp"
-    alt: "Les participant·es discutent autour du buffet après les talks."
+    alt: "Une intervenante prend la parole à côté de l’écran chez SD Worx."
   - image: "/images/events/soiree-sd-worx-decembre-2026-05.webp"
-    alt: "Un intervenant debout à côté d’une diapositive sur fond sombre."
+    alt: "Un intervenant devant la diapositive sur le go-to-market."
   - image: "/images/events/soiree-sd-worx-decembre-2026-06.webp"
     alt: "Un intervenant présente son sujet devant une diapositive bleue."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-05.jpg"
+    alt: "Le public et l’écran vus depuis les derniers rangs."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-06.jpg"
+    alt: "Vue de face sur les gradins et les premiers rangs chez SD Worx."
+  - image: "/images/events/soiree-sd-worx-decembre-2026-04.webp"
+    alt: "Les participant·es discutent autour du buffet après les talks."
 ---
 
 Le 10 décembre 2026, la communauté Ocean Tech s’est retrouvée chez [SD Worx](https://www.sdworx.fr/fr-fr) à Bayonne. Fabien Paupier a parlé de la recherche d’un marché pour un SaaS ou un service. Arnaud Lemaire a ensuite exploré ce que l’IA change dans la façon de développer des logiciels.

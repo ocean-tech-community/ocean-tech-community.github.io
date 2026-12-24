@@ -14,6 +14,11 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/eqiydhk2"
+gallery:
+  - image: "/images/events/apero-bobs-beer.jpg"
+    alt: "Les participant·es discutent entre la boutique et le comptoir du Bob’s Beer."
+  - image: "/images/events/apero-anglet-juillet-2026-02.jpg"
+    alt: "Des groupes se forment autour des tables hautes devant le bar."
 ---
 
 En juillet, on a retrouvé le format apéro à Anglet. Chacun·e pouvait venir discuter de son quotidien dans le développement, le design, le produit, la data ou les ops.

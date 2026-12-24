@@ -14,6 +14,11 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/k6tqgk9d"
+gallery:
+  - image: "/images/events/apero-anglet-aout-2026-01.jpg"
+    alt: "Discussion autour d’une table sous les lettres lumineuses du Bob’s Beer."
+  - image: "/images/events/apero-anglet-aout-2026-02.jpg"
+    alt: "Vue du bar depuis le mange-debout près des fenêtres."
 ---
 
 Pour ce dixième rendez-vous, on a proposé aux personnes qui travaillent sur la côte basco-landaise, à distance ou sur place, de se retrouver au Bob’s Beer pour échanger sur leurs métiers.

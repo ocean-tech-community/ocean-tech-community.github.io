@@ -33,9 +33,19 @@ talks:
       Les outils agentiques et les workflows assistés par IA ne sont plus optionnels : ils font partie du métier. Les développeurs ont besoin de comprendre ce que ces outils apportent réellement, pas seulement ce qu'ils promettent.
 gallery:
   - image: "/images/events/wikicampers-ux-writing.webp"
-    alt: "Emma Larragueta présente son talk sur l’UX Writing devant la communauté Ocean Tech chez Wikicampers."
-  - image: "/images/events/wikicampers-spec-driven-development.webp"
-    alt: "Pascal Marzo présente son retour d’expérience sur le Spec Driven Development chez Wikicampers."
+    alt: "Emma Larragueta présente l’UX Writing devant le van orange de Wikicampers."
+  - image: "/images/events/soiree-wikicampers-juin-2026-02.jpg"
+    alt: "Deux intervenantes échangent devant l’écran de présentation."
+  - image: "/images/events/soiree-wikicampers-juin-2026-03.jpg"
+    alt: "Pascal Marzo présente son retour d’expérience sur le Spec Driven Development."
+  - image: "/images/events/soiree-wikicampers-juin-2026-04.jpg"
+    alt: "Pascal Marzo explique un schéma aux premiers rangs."
+  - image: "/images/events/soiree-wikicampers-juin-2026-05.jpg"
+    alt: "Le public fait face à l’intervenant devant les grandes baies vitrées."
+  - image: "/images/events/soiree-wikicampers-juin-2026-06.jpg"
+    alt: "Vue du fond de la salle pendant la présentation sur l’UX Writing."
+  - image: "/images/events/soiree-wikicampers-juin-2026-07.jpg"
+    alt: "Les participant·es se retrouvent autour du buffet après les talks."
 ---
 
 Le 25 juin 2026, Ocean Tech a tenu sa deuxième soirée dans les locaux de [Wikicampers](https://www.wikicampers.fr/), au 29 allée Grace Hopper, sur la technopole Izarbel à Bidart. Après une première édition organisée chez Docorga en mars, la communauté s’est retrouvée autour de deux retours d’expérience complémentaires : la place des mots dans les produits numériques et le passage du brief à l’application. Les pizzas et boissons étaient offertes par [Seyos](https://www.seyos.fr/).
