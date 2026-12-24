@@ -60,9 +60,10 @@
         <section class="event-gallery" aria-labelledby="gallery-title">
           <h2 id="gallery-title">{{ i18n "events.gallery" }}</h2>
           <div class="event-thumbnails" role="group" data-gallery aria-label="{{ i18n "events.galleryLabel" }}">
+            {{ $profile := cond (eq (len .) 1) "cover" "thumbnail" }}
             {{ range $index, $photo := . }}
               <button class="event-thumbnail" type="button" data-photo aria-label="{{ i18n "events.galleryOpen" (dict "number" (add $index 1)) }}">
-                {{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" "thumbnail" "gallery" true) }}
+                {{ partial "photo.html" (dict "src" $photo.image "alt" $photo.alt "profile" $profile "gallery" true) }}
               </button>
             {{ end }}
           </div>

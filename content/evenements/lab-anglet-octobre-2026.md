@@ -14,6 +14,9 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/kcvbiur3"
+gallery:
+  - image: "/images/events/lab-anglet-octobre-2026-01.webp"
+    alt: "Au premier Lab chez Nou coworking, les participant·es discutent autour des petites tables et du comptoir."
 ---
 
 Pour lancer les Labs, on a proposé de partir d’un exercice ou d’un défi à explorer en petit comité. Le principe était de tester plusieurs approches en binôme ou en groupe et de comparer les idées au fil du code.

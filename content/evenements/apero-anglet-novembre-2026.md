@@ -14,6 +14,9 @@ event:
   postalCode: "64600"
   addressCountry: "FR"
   url: "https://luma.com/k42fvw8z"
+gallery:
+  - image: "/images/events/apero-anglet-novembre-2026-01.jpg"
+    alt: "Les participant·es discutent autour des tables hautes du Pub No Comment à Anglet."
 ---
 
 En novembre, l’apéro a changé d’adresse pour la première fois. On s’est donné rendez-vous au No Comment pour rencontrer d’autres personnes de la communauté et échanger sur nos métiers autour d’un verre.
