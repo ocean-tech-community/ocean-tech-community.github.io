@@ -30,7 +30,9 @@
   </svg>
   <h1><span class="sr-only">{{ i18n "notFound.error" }}. </span>{{ i18n "notFound.title" }}</h1>
   <p>{{ i18n "notFound.text" }}</p>
-  <a class="btn btn-primary" href="{{ relref . "/agenda" }}">{{ i18n "notFound.agenda" }}</a>
-  <div class="page-back">{{ partial "back-link.html" (dict "href" (relref . "/") "label" (i18n "notFound.home")) }}</div>
+  <a class="btn btn-primary" href="{{ relref . "/" }}">{{ i18n "notFound.home" }}</a>
+  <div class="page-back">
+    <a href="{{ relref . "/agenda" }}"><span>{{ i18n "notFound.agenda" }}</span> <span aria-hidden="true">→</span></a>
+  </div>
 </section>
 {{ end }}
