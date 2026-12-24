@@ -1,3 +1,9 @@
+notFound:
+  error: Erreur 404
+  title: T’es pas au bon spot
+  text: La page que tu cherches n’existe pas ou a changé d’adresse.
+  agenda: Voir les prochains événements
+  home: Retour à l’accueil
 seo:
   apero: "Apéro Ocean Tech à {{ .City }} – {{ .Date }}"
 buttons:
