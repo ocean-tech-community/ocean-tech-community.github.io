@@ -1,0 +1,32 @@
+{{ define "main" }}
+<section class="container text-center lost">
+  <svg viewBox="0 0 640 264" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round">
+    <!-- Soleil, mouettes et relief de la côte -->
+    <circle cx="519" cy="93" r="52" fill="var(--accent)"/>
+    <path d="M37 180 94 134 117 144 182 103 274 176 343 151 423 172 534 121 603 180Z" fill="#c6dfd9"/>
+    <g stroke="var(--blue)" stroke-width="4">
+      <path d="M58 78q10-4 16 6 3-11 14-12M92 46q13-3 19 9 5-12 18-11M389 25q9-4 16 5 3-10 13-11"/>
+    </g>
+    <g fill="var(--blue-deep)">
+      <path id="four" fill-rule="evenodd" d="M107 151 174 51H222V141H241V174H222V212H183V174H107ZM148 141H183V88Z"/>
+      <use href="#four" x="292"/>
+    </g>
+    <!-- Bouée et cordage -->
+    <g transform="translate(320 127) rotate(-13)">
+      <circle r="77" stroke="var(--blue)" stroke-width="5"/>
+      <path d="M-78 0H78M0-78V78" stroke="var(--blue)" stroke-width="12"/>
+      <circle r="55" fill="var(--sand)" stroke="white" stroke-width="38"/>
+      <circle r="55" stroke="var(--accent)" stroke-width="38" stroke-dasharray="43.2 43.2" stroke-dashoffset="21.6" stroke-linecap="butt"/>
+      <path d="m-15-8-10 8 10 8M5-14-5 14M15-8 25 0 15 8" stroke="var(--blue-deep)" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <path fill="var(--teal)" d="M15 185Q53 157 105 177T205 179T308 181T411 178T518 178T625 181Q574 182 541 206H89Z"/>
+    <path fill="var(--blue)" d="M42 194C114 222 134 162 226 196S342 169 426 195 519 176 598 198C529 199 513 242 423 220S295 250 209 222 118 233 42 194"/>
+    <path stroke="white" stroke-width="6" d="M167 199q20-4 45 5M341 205q30-11 58-5M488 208l14-4"/>
+    <path stroke="var(--teal)" stroke-width="6" d="M142 238q26-9 58 0M281 248q23 2 45-4M426 237q33 11 67 1"/>
+  </svg>
+  <h1><span class="sr-only">{{ i18n "notFound.error" }}. </span>{{ i18n "notFound.title" }}</h1>
+  <p>{{ i18n "notFound.text" }}</p>
+  <a class="btn btn-primary" href="{{ relref . "/agenda" }}">{{ i18n "notFound.agenda" }}</a>
+  <div class="page-back">{{ partial "back-link.html" (dict "href" (relref . "/") "label" (i18n "notFound.home")) }}</div>
+</section>
+{{ end }}

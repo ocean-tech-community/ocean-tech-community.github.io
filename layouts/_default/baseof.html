@@ -2,6 +2,10 @@
 <html lang="fr">
 <head>
   {{ $title := cond .IsHome .Site.Title .Title }}
+  {{ if eq .Kind "404" }}
+    {{ $title = printf "%s – %s" (i18n "notFound.error") (i18n "notFound.title") }}
+    <meta name="robots" content="noindex">
+  {{ end }}
   {{ with .Params.seoTitle }}
     {{ $title = . }}
   {{ else with .Params.event }}

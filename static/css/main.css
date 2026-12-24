@@ -88,6 +88,34 @@ a {
   padding: 0 1.25rem;
 }
 
+/* Page 404 */
+.lost {
+  padding-block: clamp(2rem, 5vw, 4rem);
+  color: var(--blue-deep);
+  text-wrap: balance;
+}
+
+.lost > svg {
+  width: min(100%, 38rem);
+}
+
+.lost h1 {
+  font: 700 clamp(2rem, 4vw, 3rem)/1.15 Poppins, sans-serif;
+  margin: 1rem 0 0;
+}
+
+.lost p {
+  margin: 1rem auto 1.5rem;
+}
+
+.lost .btn-primary {
+  color: var(--ink);
+}
+
+.lost .page-back {
+  margin: 1rem 0 0;
+}
+
 /* ---- Landing du projet de conférence ---- */
 .conference-page {
   background: var(--sand);

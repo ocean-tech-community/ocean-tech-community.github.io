@@ -1,3 +1,9 @@
+notFound:
+  error: Erreur 404
+  title: Cette page a pris le large
+  text: Tu peux retrouver l’équipage au prochain rendez-vous Ocean Tech.
+  agenda: Voir l’agenda
+  home: Retour à l’accueil
 seo:
   apero: "Apéro Ocean Tech à {{ .City }} – {{ .Date }}"
 buttons:
