@@ -1,0 +1,6 @@
+{{/* Une date future ne décrit pas une modification déjà visible. */}}
+{{ $date := .current }}
+{{ if and (not .candidate.IsZero) (le .candidate now) (gt .candidate $date) }}
+  {{ $date = .candidate }}
+{{ end }}
+{{ return $date }}
