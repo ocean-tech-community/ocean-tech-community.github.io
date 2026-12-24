@@ -1,0 +1,19 @@
+---
+title: "Apéro Ocean Tech au Bob’s Beer"
+description: "Un apéro à Anglet pour discuter librement de tech et de produit."
+date: 2026-02-26
+event:
+  type: apero
+  name: "Apéro Ocean Tech au Bob’s Beer"
+  description: "Un apéro à Anglet pour discuter librement de tech et de produit."
+  startDate: "2026-02-26T18:30:00+01:00"
+  endDate: "2026-02-26T20:00:00+01:00"
+  locationName: "Bob’s Beer Brewpub"
+  streetAddress: "18 rue des Barthes"
+  addressLocality: "Anglet"
+  postalCode: "64600"
+  addressCountry: "FR"
+  url: "https://mobilizon.fr/events/e87e67f4-d552-47f4-8543-3c9f7a78f7c2"
+---
+
+Pour cette quatrième rencontre, on s’est donné rendez-vous dès 18h30 au Bob’s Beer. Un moment pour discuter de nos métiers et de nos projets, sans programme imposé.
