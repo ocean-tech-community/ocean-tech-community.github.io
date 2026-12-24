@@ -877,24 +877,35 @@ a {
 
 .event-thumbnail {
   display: block;
-  place-self: center;
   width: 100%;
-  pointer-events: none;
+  min-width: 0;
+  aspect-ratio: 3 / 2;
   padding: 0;
   border: 0;
   background: transparent;
+  cursor: pointer;
+}
+
+.event-thumbnail:only-child {
+  grid-column: 1 / -1;
+  aspect-ratio: auto;
+}
+
+.event-thumbnail:only-child img {
+  height: auto;
 }
 
 .event-thumbnail img {
-  width: auto;
-  height: auto;
   display: block;
-  margin: auto;
-  max-width: 100%;
-  max-height: min(45vh, 360px);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   border-radius: 14px;
-  pointer-events: auto;
-  cursor: pointer;
+}
+
+/* Garder les visages dans le cadre sur les portraits des intervenant·es. */
+.event-info[data-type="talk"] ~ .event-gallery .event-thumbnail img {
+  object-position: 50% 40%;
 }
 
 .event-thumbnail img:hover {
