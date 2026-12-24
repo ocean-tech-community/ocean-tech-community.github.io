@@ -5,6 +5,10 @@ title: "Ocean Tech – Communauté tech et produit du Pays basque et des Landes"
 # génériques /categories/ et /tags/.
 taxonomies: {}
 timeZone: Europe/Paris
+# Les dates de modification viennent du contenu éditorial ou de son historique.
+enableGitInfo: true
+frontmatter:
+  lastmod: [lastmod, ":git"]
 menus:
   main:
     - name: "Les événements"

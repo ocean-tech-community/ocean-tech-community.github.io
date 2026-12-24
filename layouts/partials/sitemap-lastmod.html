@@ -1,0 +1,83 @@
+{{ $page := . }}
+{{ $zero := time.AsTime "0001-01-01T00:00:00Z" }}
+{{ $date := $zero }}
+{{/* Les pages sans fichier peuvent hériter d’une date globale de Hugo. */}}
+{{ if and .File (le .Lastmod now) }}{{ $date = .Lastmod }}{{ end }}
+{{ if and (eq .Section "articles") .IsPage }}
+  {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .PublishDate) }}
+{{ end }}
+{{ if and (eq .Section "articles") .IsSection }}
+  {{ range .RegularPages }}
+    {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .Lastmod) }}
+    {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .PublishDate) }}
+  {{ end }}
+{{ end }}
+
+{{ $agenda := partial "agenda.html" . }}
+{{ if or .IsHome (eq .RelPermalink (relref . "/agenda")) (eq .RelPermalink (relref . "/evenements")) (and (eq .Section "evenements") .IsPage) }}
+  {{ $items := slice }}
+  {{ range $agenda.upcoming }}{{ $items = $items | append . }}{{ end }}
+  {{ range $agenda.past }}{{ $items = $items | append . }}{{ end }}
+  {{ $items = sort $items "start" "asc" }}
+  {{ if .IsHome }}
+    {{/* Seul le prochain apéro ou talk apparaît sur l’accueil. */}}
+    {{ $featured := slice }}
+    {{ range $items }}
+      {{ if in (slice "apero" "talk") .format }}{{ $featured = $featured | append . }}{{ end }}
+    {{ end }}
+    {{ $found := false }}
+    {{ range $featured }}
+      {{ $archive := partial "sitemap-archive-date.html" .page.Params.event }}
+      {{ if and (not $found) (gt $archive now) }}
+        {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .page.Lastmod) }}
+        {{ $found = true }}
+      {{ end }}
+      {{ if le $archive now }}
+        {{/* Vérifier si cette rencontre occupait la carte juste avant son archivage. */}}
+        {{ $first := false }}
+        {{ range $featured }}
+          {{ $end := partial "sitemap-archive-date.html" .page.Params.event }}
+          {{ if and (not $first) (ge $end $archive) }}
+            {{ $first = .page.RelPermalink }}
+          {{ end }}
+        {{ end }}
+        {{ if eq $first .page.RelPermalink }}
+          {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" $archive) }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ else if eq .RelPermalink (relref . "/agenda") }}
+    {{ range $items }}
+      {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .page.Lastmod) }}
+      {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" (partial "sitemap-archive-date.html" .page.Params.event)) }}
+    {{ end }}
+  {{ else if eq .RelPermalink (relref . "/evenements") }}
+    {{/* Les formats affichent les deux dernières rencontres par type. */}}
+    {{ range $format := slice "talk" "lab" }}
+      {{ $matches := slice }}
+      {{ range $agenda.past }}
+        {{ if eq .format $format }}{{ $matches = $matches | append . }}{{ end }}
+      {{ end }}
+      {{ range first 2 $matches }}
+        {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .page.Lastmod) }}
+        {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" (partial "sitemap-archive-date.html" .page.Params.event)) }}
+      {{ end }}
+    {{ end }}
+  {{ else }}
+    {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" (partial "sitemap-archive-date.html" .Params.event)) }}
+    {{ $format := .Params.event.type | default "talk" }}
+    {{ if in (slice "talk" "lab") $format }}
+      {{ $related := slice }}
+      {{ range $agenda.past }}
+        {{ if and (eq .format $format) (ne .page.RelPermalink $page.RelPermalink) }}
+          {{ $related = $related | append . }}
+        {{ end }}
+      {{ end }}
+      {{ range first 2 $related }}
+        {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" .page.Lastmod) }}
+        {{ $date = partial "sitemap-newer.html" (dict "current" $date "candidate" (partial "sitemap-archive-date.html" .page.Params.event)) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $date }}

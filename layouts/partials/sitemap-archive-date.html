@@ -1,0 +1,4 @@
+{{/* Même frontière que event-ended.html, au début du jour suivant. */}}
+{{ $end := time.AsTime (.endDate | default .startDate) }}
+{{ $day := time.AsTime ($end.Format "2006-01-02") }}
+{{ return ($day.AddDate 0 0 1) }}
