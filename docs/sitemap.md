@@ -18,9 +18,8 @@ fiches ne sont pas datées automatiquement dans les pages dépendantes. Une
 date éditoriale explicite peut servir à signaler une modification importante.
 La CI récupère l’historique complet avec `fetch-depth: 0`.
 
-Pour vérifier les règles avec une horloge simulée
+Pour vérifier le sitemap avec une horloge simulée
 
 ```sh
-python3 -m unittest discover -s tests
-hugo --minify --environment production --destination /tmp/ocean-sitemap
+hugo --minify --environment production --clock '2027-01-13T12:00:00+01:00' --destination /tmp/ocean-sitemap
 ```
