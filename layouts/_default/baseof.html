@@ -195,9 +195,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  {{ $styleVersion := readFile "static/css/main.css" | md5 }}
-  {{ if hugo.IsServer }}{{ $styleVersion = now.UnixNano }}{{ end }}
-  <link rel="stylesheet" href="/css/main.css?v={{ $styleVersion }}" />
+  {{ partial "stylesheet.html" "css/main.css" }}
   {{ if hugo.IsProduction }}
   <script defer src="https://cloud.umami.is/script.js" data-website-id="89df8b6b-5775-4150-88d7-c8c101d471c7"></script>
   {{ end }}
