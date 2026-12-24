@@ -16,6 +16,6 @@ event:
   url: "https://mobilizon.fr/events/932704ba-43f4-4979-a556-23ae8e20707d"
 ---
 
-Ocean Tech a démarré autour d’un verre au Bob’s Beer à Anglet. Une trentaine de personnes se sont retrouvées pour parler de leurs métiers, de leurs projets et faire connaissance.
+Avant de lancer Ocean Tech, on avait posé une question à la communauté sur ses envies de rencontres. Plus de 90 personnes avaient répondu. Pour ce premier apéro, l’objectif était de réunir une dizaine de personnes.
 
-Ce premier rendez-vous a donné envie de continuer à se retrouver chaque mois.
+Finalement, une trentaine de personnes se sont retrouvées au Bob’s Beer à Anglet pour parler de leurs métiers et de leurs projets. Ce premier rendez-vous a donné envie de continuer chaque mois.

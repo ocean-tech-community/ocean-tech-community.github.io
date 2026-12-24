@@ -4,7 +4,7 @@
   {{ end }}
   <div class="article-card-copy">
     <p class="article-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}</p>
-    <h3>{{ .Title }}</h3>
+    <h2>{{ .Title }}</h2>
     <p>{{ .Description }}</p>
   </div>
 </a>

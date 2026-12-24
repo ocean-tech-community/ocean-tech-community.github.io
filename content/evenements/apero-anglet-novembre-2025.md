@@ -16,4 +16,6 @@ event:
   url: "https://mobilizon.fr/events/6610b06d-b941-42a6-883f-8fcbdc84c786"
 ---
 
-Pour ce deuxième rendez-vous, on s’est retrouvé au Bob’s Beer pour poursuivre les échanges autour de la tech et du produit. Le format reste simple : un verre, des discussions libres et l’occasion de rencontrer d’autres personnes du coin.
+Après le premier apéro, Ocean Tech a fait l’objet d’un article dans Placéco. Pour ce deuxième rendez-vous, on s’est retrouvé au Bob’s Beer pour poursuivre les échanges autour de la tech et du produit.
+
+Le format du bar avait plu lors du premier apéro. Plusieurs personnes avaient aussi exprimé l’envie de participer à des soirées avec des talks, en complément des apéros mensuels.
