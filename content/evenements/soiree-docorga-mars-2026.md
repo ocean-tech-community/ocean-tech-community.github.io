@@ -26,6 +26,8 @@ gallery:
     alt: "Eve-Marie Guidier présente son talk sur le produit dans une organisation projet."
   - image: "/images/events/soiree-docorga-mars-2026-02.jpg"
     alt: "Eve-Marie Guidier s’adresse au public à côté de la diapositive de son talk."
+  - image: "/images/events/docorga-produit.webp"
+    alt: "Devant le public, Eve-Marie Guidier montre une diapositive sur sa collaboration avec le lead dev."
   - image: "/images/events/soiree-docorga-mars-2026-03.jpg"
     alt: "Thibault Le Ouay-Ducasse présente la contribution open source, ordinateur en main."
   - image: "/images/events/soiree-docorga-mars-2026-04.jpg"
