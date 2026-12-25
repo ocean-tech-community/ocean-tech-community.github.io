@@ -1,3 +1,7 @@
+testimonials:
+  title: Ce que vous retenez des rencontres
+  summary: Synthèse des retours sur Luma
+  anonymous: Témoignage anonyme
 notFound:
   error: Erreur 404
   title: T’es pas au bon spot

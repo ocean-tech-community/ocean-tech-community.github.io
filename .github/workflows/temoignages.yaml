@@ -1,0 +1,28 @@
+name: Vérifier les témoignages
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compiler avec la version de Hugo du site
+        run: |
+          version=$(awk '/^ +HUGO_VERSION:/ {print $2; exit}' .github/workflows/hugo.yaml)
+          wget -qO "$RUNNER_TEMP/hugo.deb" "https://github.com/gohugoio/hugo/releases/download/v${version}/hugo_extended_${version}_linux-amd64.deb"
+          sudo dpkg -i "$RUNNER_TEMP/hugo.deb"
+          hugo --minify --environment production
+      - name: Vérifier les emplacements
+        run: |
+          ruby -ryaml -e '
+            data = YAML.load_file("data/temoignages.yaml")
+            counts = {"public/index.html" => data.fetch("accueil", []).size,
+                      "public/evenements/index.html" => %w[apero talk].sum { |k| data.fetch(k, []).size }}
+            Dir["public/evenements/*/index.html"].each { |file| counts[file] = 0 }
+            counts.each do |file, expected|
+              actual = File.read(file).scan(/<figure class="?testimonial\b/).size
+              abort "#{file} contient #{actual} témoignages au lieu de #{expected}" unless actual == expected
+            end'

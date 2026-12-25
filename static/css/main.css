@@ -1859,6 +1859,49 @@ section {
   background: var(--sand);
 }
 
+.home-testimonials {
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 1.5rem;
+  background: var(--sand);
+  border-radius: 1rem;
+  border-top: 4px solid var(--teal);
+  overflow-wrap: anywhere;
+}
+
+.home-proof .testimonial {
+  background: var(--white);
+}
+
+.testimonial figcaption {
+  font: 700 1.125rem/1.35 Poppins, Inter, sans-serif;
+  color: var(--blue-deep);
+}
+
+.testimonial p,
+.testimonial blockquote {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.testimonial small {
+  margin-top: auto;
+  color: var(--blue);
+}
+
 .home-proof-grid {
   align-items: center;
 }

@@ -1,0 +1,14 @@
+# Uniquement du contenu publiable. Voir docs/temoignages.md.
+accueil:
+  - titre: Croiser d’autres métiers
+    synthese: La diversité des profils et la spontanéité des conversations donnent le sentiment de faire partie d’une communauté locale.
+  - titre: Sortir du télétravail
+    synthese: Quand on travaille à distance, l’apéro donne l’occasion de retrouver du monde près de chez soi et de discuter en personne.
+  - titre: Venir une première fois
+    synthese: L’ambiance et l’intérêt des talks donnent envie de revenir après une première soirée.
+apero:
+  - titre: Faire connaissance
+    synthese: Les nouvelles rencontres sont souvent citées parmi les bons souvenirs des apéros. Entrer dans une discussion déjà lancée peut aussi demander un peu de temps.
+talk:
+  - titre: Après les talks
+    synthese: Les récits de projets vécus donnent matière à poursuivre la discussion après les présentations.

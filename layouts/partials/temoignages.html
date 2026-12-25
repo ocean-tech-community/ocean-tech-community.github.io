@@ -1,0 +1,18 @@
+{{ with index hugo.Data.temoignages . }}
+  <div class="testimonials">
+    {{ range . }}
+      {{ if eq (isset . "citation") (isset . "synthese") }}
+        {{ errorf "Témoignage %q : choisir une synthèse ou une citation" .titre }}
+      {{ end }}
+      <figure class="testimonial">
+        <figcaption>{{ .titre }}</figcaption>
+        {{ with .citation }}
+          <blockquote>« {{ . }} »</blockquote>
+        {{ else }}
+          <p>{{ .synthese }}</p>
+        {{ end }}
+        <small>{{ if .citation }}{{ .signature | default (i18n "testimonials.anonymous") }}{{ else }}{{ i18n "testimonials.summary" }}{{ end }}</small>
+      </figure>
+    {{ end }}
+  </div>
+{{ end }}

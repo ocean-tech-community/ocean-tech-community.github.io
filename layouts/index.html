@@ -108,6 +108,12 @@
 </section>
 
 <section class="home-proof">
+  {{ with hugo.Data.temoignages.accueil }}
+    <div class="container home-testimonials">
+      <h2>{{ i18n "testimonials.title" }}</h2>
+      {{ partial "temoignages.html" "accueil" }}
+    </div>
+  {{ end }}
   <div class="container home-proof-grid">
     <div>
       <p class="home-stat">250+</p>
