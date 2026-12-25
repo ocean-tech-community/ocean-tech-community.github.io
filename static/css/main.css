@@ -1868,13 +1868,16 @@ section {
 
 .format-testimonials {
   margin: 1.5rem 0;
+}
+
+.format-testimonials .testimonials {
   padding: clamp(1rem, 3vw, 2rem);
   border-radius: 1.5rem;
   background: var(--sand);
 }
 
 .format-testimonials h3 {
-  margin: 0 0 1.5rem;
+  margin: 0 0 .75rem;
 }
 
 .testimonial {
