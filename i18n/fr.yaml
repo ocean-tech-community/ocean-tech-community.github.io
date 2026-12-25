@@ -11,7 +11,6 @@ notFound:
 seo:
   apero: "Apéro Ocean Tech à {{ .City }} – {{ .Date }}"
 buttons:
-  agenda: Voir les prochains rendez-vous
   join: Rejoins-nous
   cfp: Propose un sujet
   partner: Devenir partenaire

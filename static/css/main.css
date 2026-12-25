@@ -1057,24 +1057,6 @@ section[data-agenda] { padding: 0; }
   margin-block: 1.5rem;
 }
 
-.formats-page .event-cta .btn {
-  height: auto;
-  min-height: 2.8rem;
-  padding-block: .6rem;
-  line-height: 1.25;
-  text-align: center;
-  color: var(--blue-deep);
-}
-
-.formats-page .btn-outline {
-  border: 2px solid var(--blue);
-  background: var(--white);
-}
-
-.formats-page .btn-outline:hover {
-  background: var(--sand);
-}
-
 .formats-page .event-cta .btn:focus-visible {
   outline: 3px solid var(--blue-deep);
   outline-offset: 4px;
