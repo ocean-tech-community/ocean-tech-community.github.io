@@ -1985,7 +1985,7 @@ section {
 
 .home-conference-cta {
   padding: clamp(3rem, 6vw, 5rem) 0;
-  background: var(--white);
+  background: var(--sand);
   color: var(--ink);
 }
 
