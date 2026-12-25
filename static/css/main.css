@@ -1862,6 +1862,12 @@ section {
 
 .home-proof {
   background: var(--sand);
+  padding-top: 0;
+}
+
+.home-proof-grid {
+  border-top: 1px solid rgb(15 94 126 / 18%);
+  padding-top: 3rem;
 }
 
 .home-proof-intro {
@@ -1881,15 +1887,20 @@ section {
   margin: 1.25rem 0 1.6rem;
 }
 
-.testimonial {
-  margin: 1.75rem 0;
-  padding-inline-start: 1.5rem;
-  border-inline-start: 4px solid var(--teal);
-  color: var(--blue-deep);
-  overflow-wrap: anywhere;
+.format-testimonials {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 1.5rem;
+  background: var(--sand);
 }
 
-.home-proof .testimonial {
+.format-testimonials h3 {
+  margin: 0 0 1.5rem;
+}
+
+.testimonial {
+  color: var(--blue-deep);
+  overflow-wrap: anywhere;
   --tail: 1.75rem;
   margin: 0;
   padding: 0;
@@ -1897,11 +1908,15 @@ section {
   width: 92%;
 }
 
-.home-proof .testimonial + .testimonial {
+.testimonial + .testimonial {
   margin-top: 1rem;
 }
 
-.home-proof .testimonial blockquote {
+.testimonial blockquote {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.45vw, 1.28rem);
+  line-height: 1.55;
+  text-wrap: pretty;
   position: relative;
   padding: 1rem 1.4rem;
   border-radius: 1.5rem;
@@ -1909,7 +1924,7 @@ section {
   box-shadow: 0 5px 16px rgb(3 49 75 / 6%);
 }
 
-.home-proof .testimonial blockquote::after {
+.testimonial blockquote::after {
   content: "";
   position: absolute;
   left: var(--tail);
@@ -1920,30 +1935,31 @@ section {
   clip-path: polygon(0 0, 100% 0, 0 100%);
 }
 
-.home-proof .testimonial figcaption {
-  margin: 1rem var(--tail) 0;
+.testimonial figcaption {
+  font-weight: 700;
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  margin: .85rem .55rem 0;
 }
 
-.home-proof .testimonial figcaption::before {
-  content: none;
+.testimonial svg {
+  flex: none;
 }
 
-.home-proof .testimonial:nth-child(even) {
+.testimonial:nth-child(even) {
   margin-left: auto;
 }
 
-.home-proof .testimonial:nth-child(even) blockquote {
-  background: var(--blue);
-  color: var(--white);
-}
-
-.home-proof .testimonial:nth-child(even) blockquote::after {
+.testimonial:nth-child(even) blockquote::after {
   left: auto;
   right: var(--tail);
   transform: scaleX(-1);
 }
 
-.home-proof .testimonial:nth-child(even) figcaption {
+.testimonial:nth-child(even) figcaption {
+  flex-direction: row-reverse;
   text-align: right;
 }
 
@@ -1953,32 +1969,9 @@ section {
     text-align: center;
   }
 
-  .home-proof .testimonial {
+  .testimonial {
     width: 100%;
   }
-}
-
-.testimonial blockquote {
-  margin: 0;
-  font-size: clamp(1.05rem, 1.45vw, 1.28rem);
-  line-height: 1.55;
-  text-wrap: pretty;
-}
-
-.testimonial figcaption {
-  margin-top: .65rem;
-  font-weight: 700;
-  color: var(--blue);
-}
-
-.testimonial figcaption::before {
-  content: "";
-  display: inline-block;
-  vertical-align: middle;
-  width: 1.5rem;
-  height: 3px;
-  margin-right: .55rem;
-  background: var(--teal);
 }
 
 .testimonial figcaption span {

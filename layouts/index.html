@@ -71,6 +71,20 @@
   </div>
 </section>
 
+<section class="home-proof" aria-labelledby="community-title">
+  {{ $testimonials := partial "temoignages.html" "accueil" }}
+  <div class="container home-proof-grid">
+    <div class="home-proof-intro">
+      <h2 id="community-title"><span class="home-stat">250+</span> {{ i18n "home.homepage.proof.title" }}</h2>
+      {{ if not (strings.TrimSpace $testimonials) }}
+        <p>{{ i18n "home.homepage.cta.text" }}</p>
+        {{ partial "join-link" . }}
+      {{ end }}
+    </div>
+    {{ $testimonials }}
+  </div>
+</section>
+
 <section class="home-formats">
   <div class="container">
     <div class="home-section-heading">
@@ -104,20 +118,6 @@
       </article>
     </div>
     <p class="home-formats-link"><a class="btn btn-secondary" href="{{ relref . "evenements" }}">{{ i18n "home.homepage.formats.link" }}</a></p>
-  </div>
-</section>
-
-<section class="home-proof" aria-labelledby="community-title">
-  {{ $testimonials := partial "temoignages.html" "accueil" }}
-  <div class="container home-proof-grid">
-    <div class="home-proof-intro">
-      <h2 id="community-title"><span class="home-stat">250+</span> {{ i18n "home.homepage.proof.title" }}</h2>
-      {{ if not (strings.TrimSpace $testimonials) }}
-        <p>{{ i18n "home.homepage.cta.text" }}</p>
-        {{ partial "join-link" . }}
-      {{ end }}
-    </div>
-    {{ $testimonials }}
   </div>
 </section>
 

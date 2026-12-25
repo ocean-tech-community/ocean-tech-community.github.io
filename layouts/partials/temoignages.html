@@ -8,7 +8,10 @@
       {{ if not .citation }}{{ errorf "Citation manquante dans les témoignages" }}{{ end }}
       <figure class="testimonial">
         <blockquote>« {{ .citation }} »</blockquote>
-        <figcaption>{{ .prenom | default (i18n "testimonials.anonymous") }}{{ with .poste }}<span> · {{ . }}</span>{{ end }}</figcaption>
+        <figcaption>
+          {{ with .prenom }}{{ partial "compagnon-marin.html" . }}{{ end }}
+          <div>{{ .prenom | default (i18n "testimonials.anonymous") }}{{ with .poste }}<span> · {{ . }}</span>{{ end }}</div>
+        </figcaption>
       </figure>
     {{ end }}
   </div>
