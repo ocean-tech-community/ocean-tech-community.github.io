@@ -1680,7 +1680,7 @@ section {
 .home-arguments {
   margin-top: -6rem;
   padding-top: calc(3.5rem + 6rem);
-  background: var(--sand);
+  background: var(--white);
 }
 
 .home-proof-grid {
@@ -1862,12 +1862,6 @@ section {
 
 .home-proof {
   background: var(--sand);
-  padding-top: 0;
-}
-
-.home-proof-grid {
-  border-top: 1px solid rgb(15 94 126 / 18%);
-  padding-top: 3rem;
 }
 
 .home-proof-intro {
