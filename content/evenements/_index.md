@@ -6,9 +6,7 @@ description: "Quel format choisir ? Viens faire connaissance à l’apéro, éco
 
 Ocean Tech réunit la communauté tech & produit de la côte basco-landaise autour de trois formats complémentaires : des apéros pour se rencontrer, des soirées pour découvrir des retours d’expérience et des Labs pour pratiquer ensemble. Que tu sois dev, designer, PM, en freelance, salarié·e, étudiant·e ou simplement curieux·se, tu es le bienvenu aux apéros et aux soirées. Pour les Labs, il faut quelques bases en code.
 
-[Voir les prochains rendez-vous dans l’agenda](/agenda/)
-
-{{< event-types >}}
+{{< agenda-button >}}
 
 ## Les apéros
 

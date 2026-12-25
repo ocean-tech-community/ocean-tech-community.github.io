@@ -11,6 +11,7 @@ notFound:
 seo:
   apero: "Apéro Ocean Tech à {{ .City }} – {{ .Date }}"
 buttons:
+  agenda: Voir les prochains rendez-vous
   join: Rejoins-nous
   cfp: Propose un sujet
   partner: Devenir partenaire
@@ -78,14 +79,6 @@ events:
   pastSuggestions:
     talk: Dernières soirées passées
     lab: Derniers Labs passés
-  types:
-    ariaLabel: "Les trois formats d’événements Ocean Tech"
-    evenings:
-      heading: "Les soirées"
-    apero:
-      heading: "Les apéros"
-    labs:
-      heading: "Les Labs"
   program:
     label: "Au programme"
   talks: Les talks

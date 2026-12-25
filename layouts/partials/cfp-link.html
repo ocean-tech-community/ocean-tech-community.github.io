@@ -1,4 +1,4 @@
-<a class="btn btn-primary"
+<a class="btn {{ if and .IsSection (eq .Section "evenements") }}btn-outline{{ else }}btn-primary{{ end }}"
    target="_blank"
    rel="noopener noreferrer" data-umami-event="speaker-apply-click"
    href="{{ .Site.Params.cfpUrl }}">

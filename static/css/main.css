@@ -1053,25 +1053,39 @@ section[data-agenda] { padding: 0; }
 .event-details a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 0.16em; }
 .event-cta { display: flex; justify-content: center; margin: 1.5rem 0 2.75rem; }
 
-.event-types {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .25rem 1.25rem;
-  margin-block: 1rem;
+.formats-page .event-cta {
+  margin-block: 1.5rem;
 }
 
-.event-types a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
+.formats-page .event-cta .btn {
+  height: auto;
+  min-height: 2.8rem;
+  padding-block: .6rem;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--blue-deep);
 }
 
-.single-page .page-content .event-types ~ h2 {
+.formats-page .btn-outline {
+  border: 2px solid var(--blue);
+  background: var(--white);
+}
+
+.formats-page .btn-outline:hover {
+  background: var(--sand);
+}
+
+.formats-page .event-cta .btn:focus-visible {
+  outline: 3px solid var(--blue-deep);
+  outline-offset: 4px;
+}
+
+.single-page.formats-page .page-content > h2 {
   margin-top: 1.75rem;
   scroll-margin-top: 6rem;
 }
 
-.page-content .event-types ~ .past-events {
+.formats-page .page-content .past-events {
   padding: 0;
   margin: 1.5rem 0 0;
 }
