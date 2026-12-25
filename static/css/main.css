@@ -1890,15 +1890,72 @@ section {
 }
 
 .home-proof .testimonial {
+  --tail: 1.75rem;
   margin: 0;
   padding: 0;
   border: none;
+  width: 92%;
 }
 
 .home-proof .testimonial + .testimonial {
-  margin-top: 1.4rem;
-  padding-top: 1.4rem;
-  border-top: 1px solid rgb(15 94 126 / 25%);
+  margin-top: 1rem;
+}
+
+.home-proof .testimonial blockquote {
+  position: relative;
+  padding: 1rem 1.4rem;
+  border-radius: 1.5rem;
+  background: var(--white);
+  box-shadow: 0 5px 16px rgb(3 49 75 / 6%);
+}
+
+.home-proof .testimonial blockquote::after {
+  content: "";
+  position: absolute;
+  left: var(--tail);
+  bottom: -.75rem;
+  width: 1.25rem;
+  height: .85rem;
+  background: inherit;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.home-proof .testimonial figcaption {
+  margin: 1rem var(--tail) 0;
+}
+
+.home-proof .testimonial figcaption::before {
+  content: none;
+}
+
+.home-proof .testimonial:nth-child(even) {
+  margin-left: auto;
+}
+
+.home-proof .testimonial:nth-child(even) blockquote {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.home-proof .testimonial:nth-child(even) blockquote::after {
+  left: auto;
+  right: var(--tail);
+  transform: scaleX(-1);
+}
+
+.home-proof .testimonial:nth-child(even) figcaption {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .home-proof-intro {
+    justify-self: center;
+    text-align: center;
+  }
+
+  .home-proof .testimonial {
+    width: 100%;
+  }
 }
 
 .testimonial blockquote {

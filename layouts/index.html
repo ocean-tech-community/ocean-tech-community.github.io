@@ -108,13 +108,16 @@
 </section>
 
 <section class="home-proof" aria-labelledby="community-title">
+  {{ $testimonials := partial "temoignages.html" "accueil" }}
   <div class="container home-proof-grid">
     <div class="home-proof-intro">
       <h2 id="community-title"><span class="home-stat">250+</span> {{ i18n "home.homepage.proof.title" }}</h2>
-      <p>{{ i18n "home.homepage.cta.text" }}</p>
-      {{ partial "join-link" . }}
+      {{ if not (strings.TrimSpace $testimonials) }}
+        <p>{{ i18n "home.homepage.cta.text" }}</p>
+        {{ partial "join-link" . }}
+      {{ end }}
     </div>
-    {{ partial "temoignages.html" "accueil" }}
+    {{ $testimonials }}
   </div>
 </section>
 
