@@ -1,0 +1,18 @@
+{{ $data := hugo.Data.temoignages }}
+{{ if and hugo.IsServer hugo.IsDevelopment site.Params.apercutemoignages }}
+  {{ $data = site.Params.apercutemoignages }}
+{{ end }}
+{{ with index $data . }}
+  <div class="testimonials">
+    {{ range . }}
+      {{ if not .citation }}{{ errorf "Citation manquante dans les témoignages" }}{{ end }}
+      <figure class="testimonial">
+        <blockquote>« {{ .citation }} »</blockquote>
+        <figcaption>
+          {{ with .prenom }}{{ partial "compagnon-marin.html" . }}{{ end }}
+          <div>{{ .prenom | default (i18n "testimonials.anonymous") }}{{ with .poste }}<span> · {{ . }}</span>{{ end }}</div>
+        </figcaption>
+      </figure>
+    {{ end }}
+  </div>
+{{ end }}

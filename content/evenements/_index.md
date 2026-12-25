@@ -4,11 +4,9 @@ seoTitle: "Apéros, soirées et Labs tech et produit"
 description: "Quel format choisir ? Viens faire connaissance à l’apéro, écouter des talks en soirée ou pratiquer entre pairs en petit comité lors d’un Lab."
 ---
 
-Ocean Tech réunit la communauté tech & produit de la côte basco-landaise autour de trois formats complémentaires : des apéros pour se rencontrer, des soirées pour découvrir des retours d’expérience et des Labs pour pratiquer ensemble. Que tu sois dev, designer, PM, en freelance, salarié·e, étudiant·e ou simplement curieux·se, tu es le bienvenu aux apéros et aux soirées. Pour les Labs, il faut quelques bases en code.
+Envie de rencontrer la communauté tech et produit de la côte basco-landaise ? Choisis **l’apéro** pour faire connaissance, **la soirée** pour découvrir des retours d’expérience ou **le Lab** pour pratiquer en petit groupe.
 
-[Voir les prochains rendez-vous dans l’agenda](/agenda/)
-
-{{< event-types >}}
+Tu peux venir seul·e. Seuls les Labs demandent quelques bases en programmation.
 
 ## Les apéros
 
@@ -18,19 +16,23 @@ Chaque mois, on se retrouve au Bob’s Beer, à Anglet, pour un apéro sans prog
 
 Le Bob’s Beer se trouve au 18 rue des Barthes, à Anglet. Le lieu est central, avec un parking à proximité, et accessible en bus : ligne 3 depuis Saint-Jean-de-Luz, ligne T1 depuis Bayonne et Biarritz. Viens comme tu es, même si tu ne connais encore personne.
 
+{{< temoignages format="apero" >}}
+
 ## Les soirées
 
 > Écouter des expériences vécues et prolonger la discussion autour d’un verre.
 
 Organisées une fois par trimestre, nos soirées ont lieu chez une entreprise locale qui ouvre ses portes à la communauté. Le programme : des talks puis un moment convivial pour poursuivre les échanges autour de pizzas et de boissons. C’est l’occasion de découvrir les pratiques, les métiers et les projets qui font vivre la tech locale.
 
-Tu as une expérience à partager, un projet qui t’a appris quelque chose ou une idée qui mérite d’être discutée ? Nous cherchons des speakers pour les prochaines soirées. Tous les sujets autour du logiciel, du produit, du design, de l’architecture, de la data ou de l’IA sont les bienvenus.
-
-{{< cfp-button >}}
-
-Tu veux en savoir plus avant de proposer ? Consulte la page [Devenir speaker](/devenir-speaker/).
+{{< temoignages format="talk" >}}
 
 {{< past-events format="talk" >}}
+
+### Envie de partager ton expérience ?
+
+Une décision technique, un choix produit ou une erreur qui t’a fait progresser peuvent être le point de départ d’un talk. Si tu hésites, [découvre comment se passe une prise de parole](/devenir-speaker/).
+
+{{< cfp-button >}}
 
 ## Les Labs Ocean Tech
 
@@ -67,6 +69,8 @@ Un apéro participatif permet aussi de démarrer la rencontre simplement : chacu
 
 {{< past-events format="lab" >}}
 
-## Questions pratiques
+## Envie de participer ?
 
-Retrouve les réponses aux questions les plus fréquentes sur la page [Questions fréquentes](/faq/).
+Consulte [l’agenda des prochains rendez-vous](/agenda/) pour choisir une date et t’inscrire.
+
+Tu as une question avant de venir ? [Consulte les questions fréquentes](/faq/).

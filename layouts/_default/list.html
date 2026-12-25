@@ -1,5 +1,5 @@
 {{ define "main" }}
-<article class="single-page">
+<article class="single-page{{ if eq .Section "evenements" }} formats-page{{ end }}">
   <div class="container">
     <h1>{{ .Title }}</h1>
   </div>

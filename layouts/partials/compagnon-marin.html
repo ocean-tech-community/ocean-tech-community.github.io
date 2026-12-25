@@ -1,0 +1,22 @@
+{{ $initiale := strings.Substr (lower .) 0 1 }}
+<svg aria-hidden="true" focusable="false" width="52" height="48" viewBox="0 0 64 58" fill="none" stroke="var(--blue-deep)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  {{ if in "adgjmpsvy" $initiale }}
+    <!-- Crabe -->
+    <path d="M17 33Q4 29 8 19M47 33Q60 29 56 19M21 39Q8 38 7 46M43 39Q56 38 57 46M22 44L15 51M42 44L49 51"/>
+    <path fill="#ff956e" d="M9 22Q-2 17 5 5L10 13L16 7Q22 20 9 22ZM55 22Q66 17 59 5L54 13L48 7Q42 20 55 22ZM12 34C12 12 52 12 52 34C52 53 12 53 12 34Z"/>
+    <path fill="white" d="M17 25a8 8 0 1 0 16 0a8 8 0 1 0-16 0M33 25a8 8 0 1 0 16 0a8 8 0 1 0-16 0"/>
+  {{ else if in "behknqtwz" $initiale }}
+    <!-- Poulpe -->
+    <path fill="#b9acfa" d="M12 30C4 0 60 0 52 30Q49 42 59 37Q64 48 48 46Q39 58 32 46Q25 58 16 46Q0 48 5 37Q15 42 12 30Z"/>
+    <path d="M19 19Q21 15 26 15" stroke="white" stroke-width="3"/>
+  {{ else }}
+    <!-- Baleine -->
+    <path fill="#74dce3" d="M10 31C10 8 44 8 49 27Q52 32 54 28Q46 20 54 15L57 21L62 18Q64 26 58 29C56 55 10 57 10 31Z"/>
+    <path d="M29 9Q26 2 21 5M34 9Q37 1 42 4" stroke="var(--blue)" stroke-width="3"/>
+    <path d="M16 40Q30 49 45 41" stroke="white" stroke-width="3"/>
+  {{ end }}
+  <g fill="var(--blue-deep)" stroke="none">
+    <circle cx="25" cy="26" r="2.6"/><circle cx="41" cy="26" r="2.6"/>
+  </g>
+  <path d="M29 34Q33 39 37 34"/>
+</svg>

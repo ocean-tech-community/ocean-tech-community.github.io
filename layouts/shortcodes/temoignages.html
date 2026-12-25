@@ -1,0 +1,8 @@
+{{ $format := .Get "format" }}
+{{ $retours := partial "temoignages.html" $format }}
+{{ if strings.TrimSpace $retours }}
+  <div class="format-testimonials">
+    <h3>{{ i18n (printf "testimonials.%s" $format) }}</h3>
+    {{ $retours }}
+  </div>
+{{ end }}
