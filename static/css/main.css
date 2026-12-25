@@ -1054,42 +1054,35 @@ section[data-agenda] { padding: 0; }
 .event-cta { display: flex; justify-content: center; margin: 1.5rem 0 2.75rem; }
 
 .event-types {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-  margin: 2rem 0 3.25rem;
-}
-
-.event-type {
   display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  margin-block: 1rem;
+}
+
+.event-types a {
+  display: inline-flex;
   align-items: center;
-  gap: 1rem;
-  padding: 1.25rem;
-  background: var(--white);
-  border: 1px solid #dbe5e8;
-  border-radius: 14px;
-  box-shadow: 0 8px 20px #09263a0b;
+  min-height: 2.75rem;
 }
 
-.event-type-icon {
-  display: grid;
-  flex: 0 0 2.75rem;
-  width: 2.75rem;
-  height: 2.75rem;
-  place-items: center;
-  border-radius: 50%;
-  background: #e8f8fa;
-  font-size: 1.25rem;
+.single-page .page-content .event-types ~ h2 {
+  margin-top: 1.75rem;
+  scroll-margin-top: 6rem;
 }
 
-.single-page:not(.team-page) .page-content .event-type h2 {
-  margin: 0 0 0.2rem;
-  color: var(--blue-deep);
-  font-family: Poppins, Inter, sans-serif;
-  font-size: 1.05rem;
+.page-content .event-types ~ .past-events {
+  padding: 0;
+  margin: 1.5rem 0 0;
 }
 
-.event-type p { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+.page-content .past-events h3 {
+  margin: 0 0 .75rem;
+}
+
+.page-content .past-events ul {
+  margin: 0;
+}
 
 .past-events {
   margin-block: 1.5rem;
@@ -1116,10 +1109,6 @@ section[data-agenda] { padding: 0; }
 
 .event-page .event-introduction blockquote p {
   margin: 0;
-}
-
-@media (max-width: 560px) {
-  .event-types { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 560px) {
@@ -1882,7 +1871,7 @@ section {
 }
 
 .format-testimonials {
-  margin: 2rem 0;
+  margin: 1.5rem 0;
   padding: clamp(1rem, 3vw, 2rem);
   border-radius: 1.5rem;
   background: var(--sand);

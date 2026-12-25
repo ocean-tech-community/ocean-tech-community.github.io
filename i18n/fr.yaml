@@ -1,6 +1,6 @@
 testimonials:
-  apero: Après l’apéro, vous nous avez dit…
-  talk: Après la soirée, vous nous avez dit…
+  apero: Quelques témoignages de participant·es aux apéros
+  talk: Quelques témoignages de participant·es aux soirées
   anonymous: Témoignage anonyme
 notFound:
   error: Erreur 404
@@ -82,13 +82,10 @@ events:
     ariaLabel: "Les trois formats d’événements Ocean Tech"
     evenings:
       heading: "Les soirées"
-      text: "Une soirée par trimestre chez une entreprise locale : talks, retours d’expérience, pizzas et échanges."
     apero:
       heading: "Les apéros"
-      text: "Un rendez-vous mensuel au Bob’s Beer, sans programme, pour discuter et créer des connexions locales."
     labs:
       heading: "Les Labs"
-      text: "Des rencontres en petit comité pour coder et apprendre entre pairs. Quelques bases en code suffisent ; ordinateur recommandé."
   program:
     label: "Au programme"
   talks: Les talks
