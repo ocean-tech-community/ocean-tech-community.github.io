@@ -107,27 +107,14 @@
   </div>
 </section>
 
-<section class="home-proof">
-  {{ with hugo.Data.temoignages.accueil }}
-    <div class="container home-testimonials">
-      <h2>{{ i18n "testimonials.title" }}</h2>
-      {{ partial "temoignages.html" "accueil" }}
-    </div>
-  {{ end }}
+<section class="home-proof" aria-labelledby="community-title">
   <div class="container home-proof-grid">
-    <div>
-      <p class="home-stat">250+</p>
-      <p class="home-stat-label">{{ i18n "home.homepage.proof.statLabel" | safeHTML }}</p>
+    <div class="home-proof-intro">
+      <h2 id="community-title"><span class="home-stat">250+</span> {{ i18n "home.homepage.proof.title" }}</h2>
+      <p>{{ i18n "home.homepage.cta.text" }}</p>
+      {{ partial "join-link" . }}
     </div>
-    <div>
-      <h2>{{ i18n "home.homepage.proof.title" }}</h2>
-      <p>{{ i18n "home.homepage.proof.text" }}</p>
-      <p class="home-proof-note">{{ i18n "home.homepage.proof.note" }}</p>
-      <div class="home-proof-join">
-        <p>{{ i18n "home.homepage.cta.text" }}</p>
-        {{ partial "join-link" . }}
-      </div>
-    </div>
+    {{ partial "temoignages.html" "accueil" }}
   </div>
 </section>
 

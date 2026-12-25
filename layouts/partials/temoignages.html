@@ -1,17 +1,14 @@
-{{ with index hugo.Data.temoignages . }}
+{{ $data := hugo.Data.temoignages }}
+{{ if and hugo.IsServer hugo.IsDevelopment site.Params.apercutemoignages }}
+  {{ $data = site.Params.apercutemoignages }}
+{{ end }}
+{{ with index $data . }}
   <div class="testimonials">
     {{ range . }}
-      {{ if eq (isset . "citation") (isset . "synthese") }}
-        {{ errorf "Témoignage %q : choisir une synthèse ou une citation" .titre }}
-      {{ end }}
+      {{ if not .citation }}{{ errorf "Citation manquante dans les témoignages" }}{{ end }}
       <figure class="testimonial">
-        <figcaption>{{ .titre }}</figcaption>
-        {{ with .citation }}
-          <blockquote>« {{ . }} »</blockquote>
-        {{ else }}
-          <p>{{ .synthese }}</p>
-        {{ end }}
-        <small>{{ if .citation }}{{ .signature | default (i18n "testimonials.anonymous") }}{{ else }}{{ i18n "testimonials.summary" }}{{ end }}</small>
+        <blockquote>« {{ .citation }} »</blockquote>
+        <figcaption>{{ .prenom | default (i18n "testimonials.anonymous") }}{{ with .poste }}<span> · {{ . }}</span>{{ end }}</figcaption>
       </figure>
     {{ end }}
   </div>

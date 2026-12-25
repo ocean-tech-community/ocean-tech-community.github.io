@@ -1,6 +1,4 @@
 testimonials:
-  title: Ce que vous retenez des rencontres
-  summary: Synthèse des retours sur Luma
   anonymous: Témoignage anonyme
 notFound:
   error: Erreur 404
@@ -221,10 +219,7 @@ home:
         title: Les Labs Ocean Tech
         text: "Des rencontres hands-on pour coder, expérimenter et apprendre entre pairs. Le sujet et le format changent à chaque Lab : kata, TDD, IA, découverte d’outils ou de langages…"
     proof:
-      statLabel: "personnes déjà inscrites<br>dans la communauté"
-      title: Un endroit pour se retrouver entre gens du logiciel.
-      text: Pour rencontrer des gens de la tech et du produit, pas besoin de monter à Bordeaux ou de filer à Paris. On se retrouve ici, autour d’un verre ou d’un talk.
-      note: Une communauté ouverte aux salarié·es, freelances, étudiant·es et curieux·ses du numérique.
+      title: membres dans la communauté Ocean Tech
     cta:
       text: Inscris-toi pour recevoir les prochaines dates et rejoindre Ocean Tech.
   section:

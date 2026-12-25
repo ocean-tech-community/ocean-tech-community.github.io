@@ -1685,10 +1685,15 @@ section {
 
 .home-proof-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   gap: clamp(2rem, 7vw, 5.5rem);
-  justify-items: center;
+  align-items: center;
+}
+
+.home-proof-intro:only-child {
+  grid-column: 1 / -1;
   text-align: center;
+  justify-self: center;
 }
 
 .home-section-heading h2,
@@ -1859,93 +1864,71 @@ section {
   background: var(--sand);
 }
 
-.home-testimonials {
-  margin-bottom: clamp(2rem, 5vw, 4rem);
+.home-proof-intro {
+  max-width: 29rem;
 }
 
-.testimonials {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  gap: 1.25rem;
-  margin: 1.5rem 0;
+.home-stat {
+  display: block;
+  margin-bottom: .65rem;
+  color: var(--blue);
+  font-size: clamp(5rem, 9vw, 7.5rem);
+  line-height: .95;
+  letter-spacing: -.075em;
+}
+
+.home-proof-intro p {
+  margin: 1.25rem 0 1.6rem;
 }
 
 .testimonial {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin: 0;
-  padding: 1.5rem;
-  background: var(--sand);
-  border-radius: 1rem;
-  border-top: 4px solid var(--teal);
+  margin: 1.75rem 0;
+  padding-inline-start: 1.5rem;
+  border-inline-start: 4px solid var(--teal);
+  color: var(--blue-deep);
   overflow-wrap: anywhere;
 }
 
 .home-proof .testimonial {
-  background: var(--white);
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.home-proof .testimonial + .testimonial {
+  margin-top: 1.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgb(15 94 126 / 25%);
+}
+
+.testimonial blockquote {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.45vw, 1.28rem);
+  line-height: 1.55;
+  text-wrap: pretty;
 }
 
 .testimonial figcaption {
-  font: 700 1.125rem/1.35 Poppins, Inter, sans-serif;
-  color: var(--blue-deep);
-}
-
-.testimonial p,
-.testimonial blockquote {
-  margin: 0;
-  line-height: 1.6;
-}
-
-.testimonial small {
-  margin-top: auto;
-  color: var(--blue);
-}
-
-.home-proof-grid {
-  align-items: center;
-}
-
-.home-stat {
-  margin: 0;
-  color: var(--blue);
-  font-family: Poppins, Inter, sans-serif;
-  font-size: clamp(4.3rem, 8vw, 6rem);
-  font-weight: 850;
-  line-height: 0.9;
-  letter-spacing: -0.07em;
-}
-
-.home-stat-label,
-.home-proof-note {
-  color: var(--muted);
+  margin-top: .65rem;
   font-weight: 700;
+  color: var(--blue);
 }
 
-.home-proof h2 {
-  max-width: 38rem;
-  margin-bottom: 0.85rem;
+.testimonial figcaption::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 1.5rem;
+  height: 3px;
+  margin-right: .55rem;
+  background: var(--teal);
 }
 
-.home-proof p {
-  max-width: 42rem;
-  margin: 0;
+.testimonial figcaption span {
+  font-weight: 400;
 }
 
-.home-proof-note {
-  margin-top: 1rem !important;
-}
-
-.home-proof-join {
-  margin-top: 1.75rem;
-}
-
-.home-proof .home-proof-join p {
-  margin-bottom: 30px;
-  font-size: 0.95rem;
-}
-
-.home-proof-join a:focus-visible {
+.home-proof-intro a:focus-visible {
   outline: 3px solid var(--blue);
   outline-offset: 4px;
 }
