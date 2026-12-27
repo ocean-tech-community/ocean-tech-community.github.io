@@ -45,7 +45,7 @@ Selon la réponse, on peut passer plusieurs semaines à revoir le parcours, chan
 
 Aujourd’hui, je peux demander à une IA de générer une bonne partie du code d’un nouveau formulaire. Encore faut-il savoir si on a besoin d’un nouveau formulaire.
 
-En tant que développeur, je peux coder exactement ce qu’on m’a demandé. Mais si je n’ai pas bien compris pourquoi on me l’a demandé, je risque de passer à côté de ce dont les gens ont besoin.
+En tant que développeur, je peux coder une fonctionnalité en étant persuadé qu’elle va résoudre le problème. Et me rendre compte, en voyant les gens l’utiliser, que je suis complètement à côté de la plaque parce que j’ai mal compris leur besoin.
 
 C’est pour ça que je trouve important de parler de produit dans une conférence tech. Comprendre les problèmes que rencontrent les personnes qui utilisent le logiciel, ça fait partie de mon métier. C’est ce qui me permet de leur proposer des solutions adaptées.
 
