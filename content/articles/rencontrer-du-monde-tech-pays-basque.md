@@ -1,7 +1,7 @@
 ---
 title: "Je viens d’arriver au Pays basque, comment rencontrer du monde dans la tech ?"
 description: "Quand je me suis installé sur le BAB, je télétravaillais et je ne connaissais personne sur place. Voilà pourquoi les meetups me manquaient et comment venir à ton premier apéro."
-date: 2026-12-25
+date: 2027-01-06
 author: "Arnaud Langlade"
 image: "/images/events/apero-anglet-avril-2026-02.jpg"
 imageAlt: "Des petits groupes discutent sur la mezzanine lors d’un apéro Ocean Tech à Anglet."
