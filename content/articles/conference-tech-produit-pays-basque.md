@@ -53,7 +53,7 @@ C’est pour ça que je trouve important de parler de produit dans une conféren
 
 Depuis qu’on se retrouve pour coder ensemble pendant les Labs Ocean Tech, l’IA revient souvent dans les discussions. C’est typiquement un sujet sur lequel, après avoir écouté un talk, on a envie d’ouvrir son ordinateur et d’essayer.
 
-On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers en petit groupe. Si tu viens d’entendre parler de *harness engineering*, par exemple, tu pourrais te faire accompagner pour construire un premier harnais de tests autour d’un agent de développement. L’idée serait d’écrire des tests qui décrivent le comportement attendu et de s’en servir pour guider l’IA dans l’écriture du code.
+On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers en petit groupe. Si tu viens d’entendre parler de *harness engineering*, par exemple, tu pourrais te faire accompagner pour construire un premier harnais de tests autour d’un agent de développement.
 
 Ce serait aussi l’occasion de recoder un peu à l’ancienne. Pour découvrir l’architecture hexagonale, tu pourrais par exemple coder et tester une règle métier sans te connecter à une base de données. Une fois que tu l’as fait toi-même, c’est plus facile de guider une IA et de vérifier que le code qu’elle génère respecte cette architecture.
 
