@@ -51,13 +51,13 @@ C’est pour ça que je trouve important de parler de produit dans une conféren
 
 ## Et si on pouvait aussi essayer sur place ?
 
-On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers dans l’esprit des Labs Ocean Tech. Tu pourrais y essayer une pratique en petit groupe, avec quelqu’un pour te guider quand tu bloques.
+Depuis qu’on se retrouve pour coder ensemble pendant les Labs Ocean Tech, l’IA revient souvent dans les discussions. C’est typiquement un sujet sur lequel, après avoir écouté un talk, on a envie d’ouvrir son ordinateur et d’essayer.
 
-Avec l’IA, nos façons de travailler évoluent. On peut déjà se retrouver avec du code qui fonctionne sans vraiment comprendre ce qu’il fait. Alors, comment on s’y prend pour vérifier ce que l’outil nous propose ? Qu’est-ce qu’on lui confie et à quel moment on reprend la main ?
+On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers en petit groupe. Si tu viens d’entendre parler de *harness engineering*, par exemple, tu pourrais te faire accompagner pour construire un premier harnais de tests autour d’un agent de développement. Quels tests lui faire lancer après chaque modification ? Quand un test échoue, de quelles informations l’agent a-t-il besoin pour corriger son erreur ? On pourrait lui confier une petite évolution et ajuster le harnais au fil de ses tentatives.
 
-En atelier, on pourrait par exemple partir des mêmes notes d’entretiens et comparer ce que chaque groupe en retient avec la synthèse proposée par une IA. Qu’est-ce qu’elle a laissé de côté ? Est-ce qu’on aurait pris la même décision en se fiant à sa seule synthèse ?
+Ce serait aussi l’occasion de recoder un peu à l’ancienne. Tu peux avoir vu plusieurs fois le schéma de l’architecture hexagonale et te demander, une fois devant ton clavier, où mettre le premier bout de code. On pourrait prendre une règle toute simple, comme empêcher deux personnes de réserver le même créneau, et essayer à deux de la coder et de la tester sans avoir besoin d’une base de données. Puis brancher une base de données sans toucher à la règle.
 
-Et puis on pourrait aussi, juste pour le plaisir, se mettre à deux devant un clavier et s’amuser à résoudre un petit exercice de programmation sans IA.
+Et les deux sujets se rejoignent. Le jour où tu demandes à une IA d’ajouter la possibilité d’annuler une réservation, avoir fait l’exercice toi-même t’aide à la guider. Tu sais lui expliquer ce qui doit rester indépendant de la base de données et vérifier que le code qu’elle génère respecte bien cette séparation.
 
 Le [projet de conférence Ocean Tech](/conference/) est encore à l’étude. On n’a arrêté ni date, ni lieu, ni programme. Avant de se lancer, j’aimerais savoir si cette envie d’avoir plus de choix près de chez nous, tu la partages.
 
