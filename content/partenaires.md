@@ -1,29 +1,73 @@
 ---
 title: "Devenir partenaire"
 seoTitle: "Devenir partenaire des rencontres Ocean Tech"
-description: "Ton entreprise est au Pays basque ou dans les Landes ? Accueille une soirée ou un Lab, ou soutiens les échanges après les talks en offrant pizzas et boissons."
+description: "Comment accueillir une soirée ou un Lab Ocean Tech au Pays basque ou dans les Landes ? Espaces, matériel, organisation et budget pour les entreprises partenaires."
 ---
 
-On cherche toujours des entreprises locales qui ont envie d’aider Ocean Tech à faire vivre la communauté tech & produit sur la côte basco-landaise. Tu as un lieu, tu veux soutenir une soirée, un Lab ou simplement donner un coup de main ? Parlons-en.
+Ocean Tech rassemble les professionnel·les et passionné·es de la tech et du produit sur la côte basco-landaise. Les entreprises du territoire peuvent contribuer à la vie de cette communauté en accueillant une rencontre dans leurs locaux ou en soutenant son organisation.
 
-## Accueillir une soirée
+## Pourquoi accueillir Ocean Tech ?
 
-On cherche des entreprises prêtes à ouvrir leurs bureaux le temps d’une soirée. C’est l’occasion de faire venir la communauté dans vos locaux, de faire connaître vos équipes, vos projets et votre culture. Si vous recrutez, c’est aussi une manière simple de rencontrer des personnes de la tech et du produit du coin.
+Accueillir une rencontre, c’est l’occasion de faire découvrir son entreprise, ses équipes et ses projets aux membres de la communauté locale.
 
-Tu peux découvrir les soirées accueillies par [Docorga en mars](/evenements/soiree-docorga-mars-2026/), [Wikicampers](/evenements/soiree-wikicampers-juin-2026/) et [SD Worx](/evenements/soiree-sd-worx-decembre-2026/).
+C’est aussi une opportunité pour les collaborateurs et collaboratrices de découvrir de nouvelles pratiques, d’assister à des conférences et de rencontrer d’autres professionnel·les du territoire, directement sur leur lieu de travail.
 
-## Sponsoriser nourriture et boissons
+Pour les entreprises qui recrutent, ces rencontres permettent également de faire connaître leurs métiers et leurs opportunités dans un cadre convivial, propice aux échanges.
 
-Les pizzas et les boissons permettent de prolonger les échanges après les talks. Nous cherchons des sponsors pour soutenir ce moment convivial et garder les soirées accessibles à toutes et tous.
+## Deux formats adaptés aux espaces disponibles
 
-## Accueillir un Lab Ocean Tech
+### Les soirées Ocean Tech
 
-Les Labs Ocean Tech sont des rencontres en petit comité, centrées sur la pratique et l’expérimentation entre pairs. Un lieu plus compact suffit : il faut surtout pouvoir accueillir une quinzaine de personnes avec des tables, des chaises, des prises électriques et une connexion Wi-Fi correcte. Un écran ou un vidéoprojecteur est un plus.
+Les soirées réunissent la communauté autour de deux talks, suivis d’un moment convivial autour de pizzas et de boissons.
 
-Accueillir un Lab permet de soutenir la communauté sans transformer la rencontre en présentation commerciale ou en session de recrutement.
+Pour accueillir une soirée, l’idéal est de disposer des équipements et espaces suivants.
 
-## Toute aide est la bienvenue
+- **30 places assises ou plus** pour assister aux présentations
+- Un écran ou un vidéoprojecteur
+- Un espace permettant de prolonger les échanges après les talks
 
-Tu peux aussi nous aider autrement : mettre un lieu en relation, relayer nos rendez-vous, partager une expertise, proposer du matériel ou imaginer une autre forme de soutien. Contacte-nous, on sera ravi·es d’échanger.
+En ouverture de soirée, l’entreprise qui accueille la rencontre dispose d’un temps de parole pour présenter son activité, ses équipes, ses projets et ses éventuelles offres d’emploi.
+
+Les soirées organisées chez [Docorga à Bayonne](/evenements/soiree-docorga-mars-2026/), [Wikicampers à Bidart](/evenements/soiree-wikicampers-juin-2026/) et [SD Worx à Bayonne](/evenements/soiree-sd-worx-decembre-2026/) permettent de découvrir différents exemples d’accueil.
+
+### Les Labs Ocean Tech
+
+Les Labs sont des rencontres en petit comité consacrées à la pratique, à l’expérimentation et au partage de connaissances entre pairs.
+
+Une simple salle de réunion peut suffire pour accueillir **jusqu’à 10 personnes**. Quelques équipements sont essentiels.
+
+- Des tables et des chaises
+- Des prises électriques
+- Une connexion Wi-Fi adaptée
+
+Un écran ou un vidéoprojecteur constitue un plus.
+
+Ce format permet également aux entreprises disposant de locaux plus modestes de contribuer à la vie de la communauté.
+
+## Une organisation simple
+
+**Ocean Tech prend en charge l’organisation de la rencontre.** L’implication de l’entreprise partenaire se limite principalement à la mise à disposition des locaux et à la présence d’une personne référente.
+
+### Avant la rencontre
+
+L’équipe Ocean Tech échange avec la personne référente pour définir les modalités d’accueil, vérifier les équipements disponibles et convenir des horaires. Elle prend en charge la programmation, la communication et la gestion des inscriptions.
+
+### Le jour de la rencontre
+
+L’équipe Ocean Tech assure l’installation, l’accueil des participant·es, le déroulement de la rencontre et le rangement des espaces à l’issue de l’événement.
+
+### Quel budget prévoir ?
+
+**Aucune participation financière n’est demandée aux entreprises qui accueillent une rencontre.**
+
+Les pizzas et les boissons proposées à l’issue des talks sont actuellement offertes par [Seyos](https://www.seyos.fr/), que nous remercions pour son soutien et son engagement auprès de la communauté.
+
+## D’autres façons de soutenir Ocean Tech
+
+Les entreprises peuvent également contribuer à la vie de la communauté en finançant un moment convivial, en prêtant du matériel, en relayant les événements ou en facilitant la mise en relation avec de nouveaux lieux d’accueil.
+
+## Envie de devenir partenaire ?
+
+Tu souhaites accueillir une prochaine rencontre ou envisager une autre forme de partenariat ? Contacte-nous pour en discuter. Nous pourrons définir ensemble le format le plus adapté aux espaces disponibles et aux possibilités de ton équipe.
 
 {{< partner-button >}}
