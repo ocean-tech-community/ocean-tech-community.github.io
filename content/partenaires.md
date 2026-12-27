@@ -3,36 +3,37 @@ title: "Devenir partenaire"
 seoTitle: "Devenir partenaire des rencontres Ocean Tech"
 description: "Ton entreprise est au Pays basque ou dans les Landes ? Accueille une soirée ou un Lab, ou soutiens les échanges après les talks en offrant pizzas et boissons."
 ---
-Tu as des bureaux au Pays basque ou dans les Landes ? Pour accueillir la communauté tech & produit du coin, **il suffit de mettre un espace à disposition et d’avoir une personne de l’équipe pour nous ouvrir les portes**. On s’occupe de l’organisation.
 
-## Quel format pour tes locaux ?
+Ton entreprise dispose de locaux au Pays basque ou dans les Landes ? Pour accueillir la communauté tech & produit de la région, il suffit de **mettre un espace à disposition et de désigner une personne de ton équipe pour nous donner accès aux locaux**. Ocean Tech prend en charge l’organisation de la rencontre.
+
+## Quel format choisir pour tes locaux ?
 
 ### Une soirée avec des talks
 
-L’idéal, c’est **au moins 30 places assises** pour suivre les présentations et un coin où partager une pizza et boire un verre après les talks. Dis-nous aussi de quoi tu disposes pour projeter les présentations. On regardera ensemble comment aménager l’espace.
+Pour une soirée, l’idéal est de disposer d’**au moins 30 places assises** et d’un espace où prolonger les échanges autour d’une pizza et d’un verre après les talks. Nous étudions avec toi l’aménagement de la salle en fonction du matériel de projection disponible.
 
-En début de soirée, **on te passe le micro** pour présenter ton entreprise, les personnes qui y travaillent et vos projets. Si vous recrutez, c’est le bon moment pour parler des postes ouverts. Chez [SD Worx à Bayonne](/evenements/soiree-sd-worx-decembre-2026/), l’équipe a profité de ce moment pour parler des profils recherchés.
+En début de soirée, **tu disposes d’un temps de parole** pour présenter ton entreprise, ton équipe et ses projets. Si ton entreprise recrute, tu peux aussi présenter les postes à pourvoir. Lors de la soirée chez [SD Worx à Bayonne](/evenements/soiree-sd-worx-decembre-2026/), l’équipe a ainsi pu expliquer quels profils elle recherchait.
 
-Pense à inviter tes collègues ! Les talks ont lieu sur place. C’est l’occasion de découvrir de nouvelles pratiques et de rencontrer d’autres personnes de la tech et du produit autour d’une pizza.
+Nous t’encourageons à inviter tes collègues à assister aux talks. C’est l’occasion de découvrir de nouvelles pratiques et d’échanger avec d’autres professionnel·les de la tech et du produit de la région, sans avoir à se déplacer.
 
-Pour voir comment d’autres équipes ont installé la salle, jette un œil aux photos des soirées chez [Docorga à Bayonne](/evenements/soiree-docorga-mars-2026/) et [Wikicampers à Bidart](/evenements/soiree-wikicampers-juin-2026/).
+Les photos des soirées chez [Docorga à Bayonne](/evenements/soiree-docorga-mars-2026/) et [Wikicampers à Bidart](/evenements/soiree-wikicampers-juin-2026/) donnent deux exemples d’aménagement de la salle.
 
 ### Un Lab en petit comité
 
-Une salle de réunion peut suffire. On se retrouve à **10 personnes maximum** pour expérimenter et travailler ensemble. Il faut des tables, des chaises, des prises et une bonne connexion Wi-Fi. Un écran ou un vidéoprojecteur est un plus.
+Un Lab réunit **10 personnes maximum** pour expérimenter, travailler ensemble et s’entraider entre pairs. Une salle de réunion équipée de tables, de chaises, de prises électriques et d’une bonne connexion Wi-Fi peut suffire. Un écran ou un vidéoprojecteur est un plus.
 
-Les Labs sont consacrés à la pratique et à l’entraide entre pairs. On garde les présentations d’entreprise et les annonces de recrutement pour les soirées.
+Pour consacrer le Lab à la pratique, nous réservons les présentations d’entreprise et les annonces de recrutement aux soirées.
 
-## Qui s’occupe de quoi ?
+## Comment se déroule l’organisation ?
 
-- **Avant la rencontre**, on fait le point avec une personne de ton équipe sur la salle, le matériel et les horaires d’accès. Ocean Tech prépare le programme, annonce la rencontre et gère les inscriptions.
-- **Le jour J**, cette personne nous ouvre les portes. On s’occupe de l’installation et de l’accueil des participant·es, puis on range les lieux avec toi.
-- **Côté budget**, tu n’as rien à prévoir au-delà de la mise à disposition des locaux. Merci à [Seyos](https://www.seyos.fr/) qui offre actuellement les pizzas et les boissons après les talks !
+- **Avant la rencontre**, nous vérifions avec la personne référente de ton équipe la disponibilité de la salle, le matériel et les horaires d’accès. Ocean Tech prépare le programme, annonce la rencontre et gère les inscriptions.
+- **Le jour de la rencontre**, la personne référente nous donne accès aux locaux. Nous préparons la salle, accueillons les participant·es et participons au rangement avec ton équipe.
+- **Aucun budget n’est à prévoir** pour accueillir une rencontre. La mise à disposition des locaux suffit. Nous remercions [Seyos](https://www.seyos.fr/) qui offre actuellement les pizzas et les boissons après les talks.
 
-## Proposer un lieu ou donner un coup de main
+## Proposer un lieu ou soutenir une rencontre
 
-Indique-nous ta ville, le nombre de personnes que tu peux accueillir et à quoi ressemble ton espace. Même si tu hésites entre les deux formats, écris-nous et on en discutera ensemble.
+Pour proposer tes locaux, indique-nous la ville, la capacité d’accueil et la configuration de l’espace. Si tu hésites entre une soirée et un Lab, nous pourrons choisir ensemble le format le plus adapté.
 
-Tu peux aussi nous mettre en contact avec un lieu, prêter du matériel, relayer les rencontres ou proposer de financer les pizzas et les boissons d’une prochaine soirée.
+Tu peux également nous mettre en relation avec un lieu d’accueil, prêter du matériel, relayer les annonces de rencontres ou proposer de financer les pizzas et les boissons d’une prochaine soirée.
 
 {{< partner-button >}}
