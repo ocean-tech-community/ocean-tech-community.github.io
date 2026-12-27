@@ -1,7 +1,7 @@
 ---
 title: "Pourquoi j’aimerais organiser une conférence tech et produit au Pays basque"
 description: "J’aimerais qu’on ait plus de choix pour assister à des conférences près de chez nous. Quels sujets te feraient venir sur la côte basco-landaise ?"
-date: 2026-12-25
+date: 2027-02-01
 author: "Arnaud Langlade"
 image: "/images/events/soiree-wikicampers-juin-2026-05.jpg"
 imageAlt: "Le public face à l’intervenant lors de la soirée Ocean Tech chez Wikicampers à Bidart."
