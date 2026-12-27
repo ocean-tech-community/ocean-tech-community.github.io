@@ -43,7 +43,7 @@ C’est d’ailleurs ce que j’aime bien dans le fait de se retrouver réguliè
 
 ## Comment je fais si je viens seul·e ?
 
-C’est une crainte qui revient souvent quand on nous parle de venir pour la première fois. Tu arrives au bar, tu vois des petits groupes en pleine discussion et tu ne sais pas trop comment t’incruster.
+C’est une crainte qui revient souvent quand on nous parle de venir pour la première fois. Tu arrives au bar, tu vois des petits groupes en pleine discussion et tu ne sais pas trop comment te joindre à la conversation.
 
 Si ça t’arrive, viens me voir. Dis-moi que c’est ta première fois et que tu ne connais personne. Je pourrai te présenter aux gens avec qui je suis en train de discuter. Tu peux aussi aller voir n’importe qui dans [l’équipe d’orga](/equipe/). On est là pour ça.
 
