@@ -45,9 +45,9 @@ Selon la réponse, on peut passer plusieurs semaines à revoir le parcours, chan
 
 Aujourd’hui, je peux demander à une IA de générer une bonne partie du code d’un nouveau formulaire. Encore faut-il savoir si on a besoin d’un nouveau formulaire.
 
-En tant que développeur, j’ai envie de comprendre pourquoi on me demande de le refaire. Pour ça, je peux m’appuyer sur mes collègues. Qu’est-ce que la Product Manager a appris en discutant avec les personnes qui ont abandonné leur réservation ? À quel moment l’UX designer les a vues hésiter ?
+En tant que développeur, je peux très bien savoir comment réaliser ce qu’on me demande sans avoir la moindre idée de ce qu’on cherche à résoudre. Dans ces conditions, comment savoir si on a choisi la bonne solution ?
 
-Si j’apprends que c’est la date du débit qui les inquiète, je peux proposer d’afficher cette date à côté du montant dès qu’on le calcule. On peut essayer ça ensemble et voir si ça lève le doute. C’est pour ça que j’ai envie qu’on parle de produit dans une conférence tech. Mieux je comprends le problème, plus je peux contribuer à trouver une solution.
+C’est pour ça que j’ai envie qu’on parle de produit dans une conférence tech. Pour pouvoir proposer d’autres pistes et trouver ensemble la solution la plus adaptée, j’ai besoin de comprendre le problème aussi bien que les collègues avec qui je travaille.
 
 ## Et si on pouvait aussi essayer sur place ?
 
