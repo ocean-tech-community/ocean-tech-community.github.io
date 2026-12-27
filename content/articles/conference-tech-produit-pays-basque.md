@@ -51,11 +51,13 @@ C’est pour ça que j’ai envie qu’on parle de produit dans une conférence 
 
 ## Et si on pouvait aussi essayer sur place ?
 
-Depuis qu’on a lancé les Labs Ocean Tech, on se retrouve en petit groupe pour coder ensemble. J’aimerais bien qu’on puisse retrouver un peu de ça pendant la conférence.
+On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers dans l’esprit des Labs Ocean Tech. Tu pourrais y essayer une pratique en petit groupe, avec quelqu’un pour te guider quand tu bloques.
 
-Parfois, quand je regarde quelqu’un coder, tout me paraît évident. Et une fois devant mon clavier, je ne sais plus par quel bout commencer. C’est souvent là qu’un coup de pouce de la personne qui anime l’atelier m’aide à comprendre ce qui m’avait échappé pendant la démo.
+Avec l’IA, nos façons de travailler évoluent. On peut déjà se retrouver avec du code qui fonctionne sans vraiment comprendre ce qu’il fait. Alors, comment on s’y prend pour vérifier ce que l’outil nous propose ? Qu’est-ce qu’on lui confie et à quel moment on reprend la main ?
 
-On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers où tu viendrais avec ton ordinateur. Ça me plairait de prendre le temps de m’amuser sur un petit exercice, d’écrire du code à la main, à deux, le temps d’un kata. On pourrait aussi explorer la façon de travailler avec une IA, par exemple en écrivant ensemble les tests qui lui permettront de vérifier ses modifications.
+En atelier, on pourrait par exemple partir des mêmes notes d’entretiens et comparer ce que chaque groupe en retient avec la synthèse proposée par une IA. Qu’est-ce qu’elle a laissé de côté ? Est-ce qu’on aurait pris la même décision en se fiant à sa seule synthèse ?
+
+Et puis on pourrait aussi, juste pour le plaisir, se mettre à deux devant un clavier et s’amuser à résoudre un petit exercice de programmation sans IA.
 
 Le [projet de conférence Ocean Tech](/conference/) est encore à l’étude. On n’a arrêté ni date, ni lieu, ni programme. Avant de se lancer, j’aimerais savoir si cette envie d’avoir plus de choix près de chez nous, tu la partages.
 
