@@ -47,7 +47,7 @@ Aujourd’hui, je peux demander à une IA de générer une bonne partie du code 
 
 En tant que développeur, je peux coder une fonctionnalité en étant persuadé qu’elle va résoudre le problème. Puis, en voyant les gens l’utiliser, je peux me rendre compte que j’avais mal compris ce dont ils avaient besoin.
 
-C’est pour ça que je trouve important de parler de produit dans une conférence tech. Comprendre les problèmes que rencontrent les personnes qui utilisent le logiciel, ça fait partie de mon métier. C’est ce qui me permet de leur proposer des solutions adaptées.
+C’est pour ça que je trouve important de parler de produit dans une conférence tech. Mieux les équipes techniques comprennent les problèmes que rencontrent les personnes qui utilisent le logiciel, plus elles sont à même de proposer des solutions adaptées.
 
 ## Et si on pouvait aussi essayer sur place ?
 
@@ -55,9 +55,7 @@ Depuis qu’on se retrouve pour coder ensemble pendant les Labs Ocean Tech, l’
 
 On pourrait imaginer une journée avec des talks et, en parallèle, des ateliers en petit groupe. Si tu viens d’entendre parler de *harness engineering*, par exemple, tu pourrais te faire accompagner pour construire un premier harnais de tests autour d’un agent de développement. Quels tests lui faire lancer après chaque modification ? Quand un test échoue, de quelles informations l’agent a-t-il besoin pour corriger son erreur ? On pourrait lui confier une petite évolution et ajuster le harnais au fil de ses tentatives.
 
-Ce serait aussi l’occasion de recoder un peu à l’ancienne. Tu peux avoir vu plusieurs fois le schéma de l’architecture hexagonale et te demander, une fois devant ton clavier, où mettre le premier bout de code. On pourrait prendre une règle toute simple, comme empêcher deux personnes de réserver le même créneau, et essayer à deux de la coder et de la tester sans avoir besoin d’une base de données. Puis brancher une base de données sans toucher à la règle.
-
-Et les deux sujets se rejoignent. Le jour où tu demandes à une IA d’ajouter la possibilité d’annuler une réservation, avoir fait l’exercice toi-même t’aide à la guider. Tu sais lui expliquer ce qui doit rester indépendant de la base de données et vérifier que le code qu’elle génère respecte bien cette séparation.
+Ce serait aussi l’occasion de recoder un peu à l’ancienne. Pour découvrir l’architecture hexagonale, tu pourrais par exemple coder et tester une règle métier sans te connecter à une base de données. Une fois que tu l’as fait toi-même, c’est plus facile de guider une IA et de vérifier que le code qu’elle génère respecte cette architecture.
 
 Le [projet de conférence Ocean Tech](/conference/) est encore à l’étude. On n’a arrêté ni date, ni lieu, ni programme. Avant de se lancer, j’aimerais savoir si cette envie d’avoir plus de choix près de chez nous, tu la partages.
 
